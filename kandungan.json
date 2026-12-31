@@ -1,10 +1,24 @@
 {
- "versi": 1798736052890,
+ "versi": 1798736264549,
  "teks": {
   "umum-1": "PENGUMUMAN DAN AKTIVITI PROGRAM"
  },
  "imej": {},
  "galeri": [
+  {
+   "gambar": "gambar/muat-naik/93db8fe5-fdbd-480f-b98e-4c975a901b6c.jpg",
+   "tajuk": "Kursus 2 2026 anjuran Program Teknologi Automotif",
+   "keterangan": "Kursus Asas Pengendalian Sistem Kenderaan",
+   "fokus": "50%",
+   "fokusY": "40%"
+  },
+  {
+   "gambar": "gambar/muat-naik/350e6f9a-8fc2-43f4-9aca-b73a325da0cc.jpg",
+   "tajuk": "Lawatan Kerja TAC Akademik",
+   "keterangan": "Lawtan di bengkel baru",
+   "fokus": "50%",
+   "fokusY": "40%"
+  },
   {
    "gambar": "pintu",
    "fokus": "82%",
@@ -76,12 +90,6 @@
  ],
  "bahan": [],
  "pengumuman": [
-  {
-   "tajuk": "Tajuk pengumuman",
-   "tarikh": "2027-01-01",
-   "butiran": "",
-   "pautan": ""
-  },
   {
    "tajuk": "MULA NGAJI DAH OIII",
    "tarikh": "2027-01-04",
