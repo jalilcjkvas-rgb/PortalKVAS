@@ -1,7 +1,8 @@
 {
- "versi": 1798736264549,
+ "versi": 1798736536940,
  "teks": {
-  "umum-1": "PENGUMUMAN DAN AKTIVITI PROGRAM"
+  "umum-1": "PENGUMUMAN DAN AKTIVITI PROGRAM",
+  "carta-2": "Carta Organisasi Program / EKSA"
  },
  "imej": {},
  "galeri": [
@@ -49,8 +50,8 @@
  ],
  "galeriSaat": 5,
  "cartaGambar": {
-  "src": "gambar/muat-naik/8a8865eb-3b31-4108-b9c6-b83a147206d8.jpg",
-  "alt": "Carta organisasi Program Teknologi Automotif KVAS"
+  "src": "gambar/muat-naik/2c21b3ab-fa9f-4e33-92a3-f524876b4afc.jpg",
+  "alt": "Carta organisasi Program Teknologi Automotif KVAS 2026"
  },
  "eksa": [
   {
