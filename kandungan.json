@@ -1,5 +1,5 @@
 {
- "versi": 1798735976966,
+ "versi": 1798736052890,
  "teks": {
   "umum-1": "PENGUMUMAN DAN AKTIVITI PROGRAM"
  },
@@ -77,7 +77,13 @@
  "bahan": [],
  "pengumuman": [
   {
-   "tajuk": "MUKA NGAJI DAH OIII",
+   "tajuk": "Tajuk pengumuman",
+   "tarikh": "2027-01-01",
+   "butiran": "",
+   "pautan": ""
+  },
+  {
+   "tajuk": "MULA NGAJI DAH OIII",
    "tarikh": "2027-01-04",
    "butiran": "KV mula dibuka untuk sesi pengajian 2027",
    "pautan": ""
