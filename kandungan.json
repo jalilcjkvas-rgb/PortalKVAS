@@ -1,5 +1,5 @@
 {
- "versi": 1798734292936,
+ "versi": 1798734490934,
  "teks": {
   "umum-1": "PENGUMUMAN DAN AKTIVITI PROGRAM"
  },
@@ -38,7 +38,13 @@
   "src": "gambar/muat-naik/8a8865eb-3b31-4108-b9c6-b83a147206d8.jpg",
   "alt": "Carta organisasi Program Teknologi Automotif KVAS"
  },
- "eksa": [],
+ "eksa": [
+  {
+   "gambar": "gambar/muat-naik/c4a81943-a652-441e-baed-980f388b6378.jpg",
+   "tajuk": "try1",
+   "keterangan": "banner buka sek"
+  }
+ ],
  "portalPdp": "https://jalilcjkvas-rgb.github.io/PortalAuto/",
  "semester": [
   [
