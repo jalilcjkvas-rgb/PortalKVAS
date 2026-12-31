@@ -1,0 +1,72 @@
+{
+ "versi": 1,
+ "teks": {},
+ "imej": {},
+ "galeri": [
+  {
+   "gambar": "pintu",
+   "fokus": "82%",
+   "fokusY": "72%",
+   "tajuk": "Kolej Vokasional Alor Setar",
+   "keterangan": "Pintu masuk utama kampus KVAS."
+  },
+  {
+   "gambar": "akademik",
+   "fokus": "60%",
+   "fokusY": "35%",
+   "tajuk": "Pameran inovasi",
+   "keterangan": "Pelajar automotif menerangkan projek kepada pelawat."
+  },
+  {
+   "gambar": "inovasi",
+   "fokusY": "45%",
+   "tajuk": "Car Safety Reminder V2",
+   "keterangan": "Kit demonstrasi dengan paparan tablet, penderia dan motor tingkap."
+  },
+  {
+   "gambar": "pencapaian",
+   "fokus": "70%",
+   "fokusY": "30%",
+   "tajuk": "Johan IDEA24",
+   "keterangan": "Pelajar KVAS menerima hadiah johan pada tahun 2024."
+  }
+ ],
+ "galeriSaat": 5,
+ "cartaGambar": null,
+ "eksa": [],
+ "portalPdp": "https://jalilcjkvas-rgb.github.io/PortalAuto/",
+ "semester": [
+  [
+   "DMD1213 Workshop Practice",
+   "DMD1223 Technical Drawing",
+   "DMD1133 Safety Management",
+   "DMD1243 Petrol Engine"
+  ],
+  [
+   "DMD2013 Diesel Engine",
+   "DMD2122 Vehicle Electric & Electronic",
+   "DMD2233 Vehicle Chassis System I",
+   "DMD2052 Manual Vehicle Powertrain"
+  ],
+  [
+   "DMD3213 Engine Management System",
+   "DMD3163 Automatic Vehicle Powertrain",
+   "DMD3073 Automotive Drawing and Design (CAD)",
+   "DMD3143 Vehicle Chassis System II",
+   "DMD3052 Final Year Project I"
+  ],
+  [
+   "DMD4113 Automotive Management",
+   "DMD4223 Automotive Service and Maintenance",
+   "DMD4163 Electric and Hybrid Vehicle",
+   "DMD4073 Automotive Air Conditioning Service",
+   "DMD4054 Final Year Project II"
+  ]
+ ],
+ "bahan": [],
+ "pengumuman": [],
+ "takwim": [],
+ "projek": [],
+ "rakan": [],
+ "alumni": []
+}
