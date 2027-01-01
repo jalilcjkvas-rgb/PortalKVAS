@@ -1,5 +1,5 @@
 {
- "versi": 1798736536940,
+ "versi": 1798769155661,
  "teks": {
   "umum-1": "PENGUMUMAN DAN AKTIVITI PROGRAM",
   "carta-2": "Carta Organisasi Program / EKSA"
@@ -49,10 +49,13 @@
   }
  ],
  "galeriSaat": 5,
- "cartaGambar": {
-  "src": "gambar/muat-naik/2c21b3ab-fa9f-4e33-92a3-f524876b4afc.jpg",
-  "alt": "Carta organisasi Program Teknologi Automotif KVAS 2026"
- },
+ "cartaSenarai": [
+  {
+   "gambar": "gambar/muat-naik/2c21b3ab-fa9f-4e33-92a3-f524876b4afc.jpg",
+   "tajuk": "Carta organisasi Program Teknologi Automotif KVAS 2026",
+   "keterangan": ""
+  }
+ ],
  "eksa": [
   {
    "gambar": "gambar/muat-naik/c4a81943-a652-441e-baed-980f388b6378.jpg",
@@ -60,37 +63,14 @@
    "keterangan": "banner buka sek"
   }
  ],
- "portalPdp": "https://jalilcjkvas-rgb.github.io/PortalAuto/",
- "semester": [
-  [
-   "DMD1213 Workshop Practice",
-   "DMD1223 Technical Drawing",
-   "DMD1133 Safety Management",
-   "DMD1243 Petrol Engine"
-  ],
-  [
-   "DMD2013 Diesel Engine",
-   "DMD2122 Vehicle Electric & Electronic",
-   "DMD2233 Vehicle Chassis System I",
-   "DMD2052 Manual Vehicle Powertrain"
-  ],
-  [
-   "DMD3213 Engine Management System",
-   "DMD3163 Automatic Vehicle Powertrain",
-   "DMD3073 Automotive Drawing and Design (CAD)",
-   "DMD3143 Vehicle Chassis System II",
-   "DMD3052 Final Year Project I"
-  ],
-  [
-   "DMD4113 Automotive Management",
-   "DMD4223 Automotive Service and Maintenance",
-   "DMD4163 Electric and Hybrid Vehicle",
-   "DMD4073 Automotive Air Conditioning Service",
-   "DMD4054 Final Year Project II"
-  ]
- ],
- "bahan": [],
  "pengumuman": [
+  {
+   "tajuk": "Tajuk pengumuman",
+   "tarikh": "2027-01-01",
+   "butiran": "",
+   "pautan": "",
+   "gambar": ""
+  },
   {
    "tajuk": "MULA NGAJI DAH OIII",
    "tarikh": "2027-01-04",
@@ -99,6 +79,13 @@
   }
  ],
  "takwim": [
+  {
+   "tajuk": "BENGKEL 2",
+   "mula": "2027-01-26",
+   "tamat": "2027-01-27",
+   "tempat": "BENGKEL AUTO BAHARU",
+   "gambar": "gambar/muat-naik/bfc002b2-f7ed-4fd0-b6ab-c764dadbc02c.jpg"
+  },
   {
    "tajuk": "BENGKEL 1",
    "mula": "2027-01-18",
