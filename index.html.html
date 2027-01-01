@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="ms"><head><meta charset="utf-8">
+<title>Portal Teknologi Automotif KVAS</title>
+<meta name="description" content="Portal Program Teknologi Automotif, Kolej Vokasional Alor Setar: profil program, pengumuman, takwim, EKSA/OSH, inovasi, arkib projek tahun akhir, rakan industri dan alumni.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Saira:wght@600;700&display=swap">
+<style>
+:root{--f:1;--kertas:#fff;--bt:#062f96;--ralat:#ad1820;color-scheme:light;--biru:#062f96;--gelap:#041f66;--merah:#d3222b;--ink:#10172b;--soft:#4b556e;--line:#cfd6e6;--pucat:#e8edfa}
+html.gelap{color-scheme:dark;--kertas:#0e1420;--ink:#e8ecf6;--soft:#adb8d0;--line:#303c55;--pucat:#162035;--bt:#a3bcff;--biru:#0b338f;--gelap:#071538;--ralat:#ff9da1}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:90px;font-size:calc(100%*var(--f))}
+body{margin:0;background:var(--kertas);color:var(--ink);font:1.0625rem/1.55 Barlow,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Saira,"Arial Narrow",Arial,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,4.6vw*var(--f),3.25rem)}h2{font-size:clamp(1.625rem,3vw*var(--f),2.25rem)}h3{font-size:1.3125rem;line-height:1.2}
+p{margin:0 0 1em;max-width:66ch}a{color:var(--bt);text-underline-offset:3px}
+img{display:block;max-width:100%}button,input,select{font:inherit}
+:focus-visible{outline:3px solid var(--merah);outline-offset:3px}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.biru{background:var(--biru);color:#fff}.biru a:not(.btn){color:#fff}.biru :focus-visible,.biru:focus-visible{outline-color:#fff}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,72px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:4px;background:var(--merah);color:#fff;font-weight:600;text-decoration:none}
+.btn:hover{background:#ad1820}.btn.alt{background:#fff;color:var(--biru)}.btn.alt:hover{background:var(--pucat)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.soft{color:var(--soft);font-size:0.9375rem}
+.js main>section:not(.on){display:none}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{header,footer nav{display:none}}
+</style></head><body>
+
+<style>
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:8px;background:var(--kertas);padding:10px;z-index:9}
+header{position:sticky;top:0;z-index:5;background:var(--kertas);border-bottom:1px solid var(--line)}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:8px max(5vw,16px);max-width:1310px}
+header img{width:158px;height:auto}
+#nav{display:flex;gap:2px}
+#nav a{display:flex;align-items:center;min-height:44px;padding:0 11px;color:var(--ink);text-decoration:none;font-weight:600;font-size:1rem;border-bottom:3px solid transparent;white-space:nowrap}
+#nav a:hover{color:var(--bt)}#nav a[aria-current]{color:var(--bt);border-color:var(--merah)}
+#menu{display:none;min-height:44px;padding:0 18px;border:0;border-radius:4px;background:var(--biru);color:#fff;font-weight:600}
+.kanan{display:flex;align-items:center;gap:8px;position:relative}.kanan>button:not(#menu){width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:4px;background:var(--kertas);color:var(--ink);font:700 19px/1 Saira,Arial,sans-serif;cursor:pointer}.kanan>button:hover{border-color:var(--bt)}
+.kanan svg{display:block;width:22px;height:22px;margin:auto;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round}html:not(.gelap) .suria,.gelap .bulan{display:none!important}html:not(.js) .kanan{display:none}
+.gelap header img{background:#fff;padding:4px 6px;border-radius:4px}
+#saiz{position:absolute;top:calc(100% + 10px);right:0;width:min(330px,calc(100vw - 32px));padding:16px;background:var(--kertas);border:1px solid var(--line);border-radius:6px;box-shadow:0 12px 30px #0004}#saiz[hidden]{display:none}#saiz b{display:block;margin-bottom:10px}
+#saiz div{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}#saiz button{min-height:64px;padding:6px 2px;border:1px solid var(--line);border-radius:4px;background:none;color:var(--ink);font:600 13px/1.2 Barlow,Arial,sans-serif;cursor:pointer}#saiz button span{display:block;font:700 1em/1.1 Saira,Arial,sans-serif}#saiz [aria-pressed=true]{background:var(--biru);border-color:var(--biru);color:#fff}
+.lagi{position:relative}#lagi{min-height:44px;padding:0 11px;border:0;border-bottom:3px solid transparent;background:none;color:var(--ink);font:600 1rem/1.2 Barlow,"Segoe UI",Arial,sans-serif;cursor:pointer}#lagi::after{content:"";display:inline-block;width:7px;height:7px;margin:0 0 3px 8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}.lagi:has([aria-current]) #lagi{color:var(--bt);border-color:var(--merah)}
+html:not(.sempit) #lagiIsi{display:none;position:absolute;right:0;top:calc(100% + 8px);width:270px;padding:6px 0;background:var(--kertas);border:1px solid var(--line);border-radius:6px;box-shadow:0 12px 30px #0003}html:not(.sempit) .lagi.buka #lagiIsi{display:block}html:not(.sempit) #lagiIsi a{padding:0 16px;border:0}html:not(.sempit) #lagiIsi a:hover{background:var(--pucat)}
+.sempit .lagi,.sempit #lagiIsi{display:contents}.sempit #lagi{display:none}
+.sempit #menu{display:block}.sempit #nav{display:none;position:absolute;inset:100% 0 auto;background:var(--kertas);flex-direction:column;padding:8px max(5vw,16px) 18px;border-bottom:1px solid var(--line);max-height:calc(100vh - 80px);overflow:auto}
+.sempit #nav.buka{display:flex}.sempit #nav a{min-height:48px;border-bottom:1px solid var(--line)}html:not(.js) header .in,html:not(.js) #nav{flex-wrap:wrap}
+@media(max-width:480px){header .in{gap:10px}header img{width:132px}}
+</style>
+<script>{const h=document.documentElement,b=k=>{try{return localStorage.getItem(k)}catch{return null}};h.classList.add('js');if(b('kvas-tema')=='gelap')h.classList.add('gelap');const f=+b('kvas-saiz');if(f>=.8&&f<=1.6)h.style.setProperty('--f',f);h.classList.toggle('sempit',innerWidth<1240*(f>1?f:1))}</script>
+<a class="skip" href="#kandungan">Terus ke kandungan</a>
+<header><div class="in">
+<a href="#utama" aria-label="Laman utama Teknologi Automotif KVAS"><img data-i="logo" src="gambar/logo.png" width="598" height="195" alt="Automotive Technology, Advancing Skills For The Future"></a>
+<nav id="nav" aria-label="Menu utama"><a href="#utama">Utama</a><a href="#pengumuman">Pengumuman</a><a href="#profil">Profil program</a><a href="#carta">Carta</a><a href="#eksa-osh">EKSA/OSH</a><a href="#inovasi">Inovasi</a><div class="lagi"><button id="lagi" aria-expanded="false" aria-controls="lagiIsi">Lagi</button><div id="lagiIsi"><a href="#projek">Arkib projek tahun akhir</a><a href="#rakan">Rakan industri dan alumni</a><a href="#portal-pelajar">Portal pelajar</a><a href="#galeri">Galeri</a></div></div><a href="#carian">Cari</a></nav>
+<div class="kanan"><button id="tema" aria-label="Tukar kepada mod gelap"><svg class="bulan" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg><svg class="suria" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.500"/><path d="M12 2v2.500M12 19.500V22M2 12h2.500M19.500 12H22M5 5l1.700 1.700M17.300 17.300L19 19M19 5l-1.700 1.700M6.700 17.300L5 19"/></svg></button><button id="aa" aria-label="Saiz tulisan" aria-expanded="false" aria-controls="saiz">Aa</button><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<div id="saiz" role="group" aria-label="Saiz tulisan" hidden><b>Saiz tulisan</b><div><button data-f="0.9"><span style="font-size:16px">A</span>Kecil</button><button data-f="1"><span style="font-size:20px">A</span>Biasa</button><button data-f="1.2"><span style="font-size:25px">A</span>Besar</button><button data-f="1.4"><span style="font-size:30px">A</span>Sangat besar</button></div></div></div>
+</div></header>
+<main id="kandungan" tabindex="-1" style="outline:0">
+
+<section id="v-utama" class="on" data-t="Utama">
+<style>
+.foto{position:relative;height:clamp(270px,44vh,520px);background:var(--gelap);overflow:hidden}
+.foto .lapis{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.1s ease}.foto .lapis.on{opacity:1}
+.foto::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,#021238d9);pointer-events:none}
+.bar{position:absolute;z-index:1;left:max(5vw,16px);right:max(5vw,16px);bottom:14px;max-width:1180px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px;color:#fff}
+.bar p{margin:0;font:600 clamp(1.0625rem,1.8vw*var(--f),1.375rem)/1.2 Saira,Arial,sans-serif}.bar div{display:flex;align-items:center;flex:none}
+.bar button{min-height:44px;border:0;background:none;color:#fff;cursor:pointer;font-weight:600}.bar #hTitik button{width:36px;padding:0}.bar #hTitik button::before{content:"";display:block;height:4px;margin:0 4px;border-radius:2px;background:#ffffff80}.bar #hTitik [aria-current]::before{background:#fff}.bar :focus-visible{outline-color:#fff;outline-offset:-2px}
+.korp{position:relative;color:#fff;background:linear-gradient(115deg,#04205f,#0a3cb4);overflow:hidden;padding-top:clamp(28px,3.4vw,48px);padding-bottom:clamp(120px,13vw,150px)}
+.korp svg{position:absolute;right:-6%;top:-6%;width:min(74%,980px);height:auto;pointer-events:none}
+.korp .in{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px clamp(28px,5vw,72px);align-items:center}
+.korp h1{font-size:clamp(2.0625rem,5vw*var(--f),3.625rem)}.korp h1 small{display:block;font:500 clamp(1.125rem,2vw*var(--f),1.375rem)/1.3 Barlow,Arial,sans-serif;margin-bottom:10px;color:#d5e0ff}
+.korp p{margin:0;font-size:1.125rem;color:#eaf0ff}
+.pilih{position:relative;margin-top:calc(-1*clamp(76px,8vw,96px));padding-inline:max(5vw,16px)}
+.pilih nav{max-width:1180px;margin:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:0 14px 34px #04206129}
+.pilih a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:132px;padding:18px 10px;background:var(--kertas);color:var(--ink);text-align:center;text-decoration:none;font-weight:600;font-size:1.125rem;line-height:1.2;transition:background .18s,color .18s}
+.pilih svg{width:36px;height:36px;fill:none;stroke:var(--bt);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pilih a:hover,.pilih a:active{background:var(--biru);color:#fff}.pilih a:hover svg,.pilih a:active svg{stroke:#fff}.pilih a:focus-visible{outline-offset:-5px}
+@media(max-width:640px){.korp .in{grid-template-columns:minmax(0,1fr)}.korp svg{width:130%;right:-50%}.pilih nav{grid-template-columns:repeat(2,minmax(0,1fr))}.pilih a{min-height:112px;font-size:1.0625rem}.bar #hTitik button{width:26px}}
+.tiga{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.6vw,36px)}
+.tiga a{color:inherit;text-decoration:none;display:block}.tiga img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.tiga h2{margin:18px 0 6px;font-size:1.6875rem;color:var(--bt)}.tiga a:hover h2{text-decoration:underline;text-decoration-color:var(--merah)}.tiga p{margin:0}
+.pintu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.pintu a{padding:clamp(30px,4.5vw,60px) max(5vw,16px);color:#fff;text-decoration:none;background:var(--gelap)}.pintu a+a{background:var(--merah)}
+.pintu a:hover h2{text-decoration:underline}.pintu p{margin:10px 0 0}.pintu a:focus-visible{outline-color:#fff;outline-offset:-6px}
+@media(max-width:640px){.tiga{grid-template-columns:minmax(0,1fr);gap:26px}.tiga a{display:grid;grid-template-columns:116px minmax(0,1fr);gap:16px;align-items:center}.tiga h2{margin-top:0;font-size:1.5rem}.pintu{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="foto" id="wira" role="region" aria-roledescription="karusel" aria-label="Gambar utama"><img class="lapis on" data-g="pintu" src="gambar/pintu.jpg" style="object-position:82% 72%" alt="Pintu masuk Kolej Vokasional Alor Setar dengan papan tanda My KVAS">
+<div class="bar"><p id="hTajuk">Kolej Vokasional Alor Setar</p><div><div id="hTitik"></div><button id="hMain">Jeda</button></div></div></div>
+<div class="band korp"><svg viewBox="0 0 900 420" aria-hidden="true" fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="34"><path d="M10 330C120 230 260 210 390 214C500 110 640 70 760 110C830 134 870 170 900 200"/><path d="M90 420C180 320 300 296 420 300C520 210 640 170 750 204C820 226 870 262 900 292"/></svg>
+<div class="in"><h1><small data-e="utama-1">Selamat datang ke</small><e-t data-e="utama-2">Portal Teknologi Automotif KVAS</e-t></h1><p data-e="utama-3">Pusat sehenti bagi maklumat program, pengumuman dan takwim, EKSA/OSH, inovasi, projek tahun akhir serta rakan industri dan alumni.</p></div></div>
+<div class="pilih"><nav aria-label="Pilihan utama"><a href="#portal-pelajar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c3 2.6 9 2.6 12 0v-4.500M22 9v6"/></svg><e-t data-e="utama-4">Portal pelajar</e-t></a><a href="#pengumuman"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 2.500v4M16 2.500v4M7.500 14h3M7.500 17.500h3M14 14h2.500"/></svg><e-t data-e="utama-umum">Pengumuman dan takwim</e-t></a><a href="#profil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15v-3l3-1 2.500-4h7L19 11l2 1v3zM3 15v3M21 15v3"/><circle cx="7.500" cy="15" r="2"/><circle cx="16.500" cy="15" r="2"/></svg><e-t data-e="utama-8">Profil program</e-t></a><a href="#carta"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.500" y="3" width="7" height="5" rx="1"/><rect x="2" y="16" width="7" height="5" rx="1"/><rect x="15" y="16" width="7" height="5" rx="1"/><path d="M12 8v4M5.500 16v-4h13v4"/></svg><e-t data-e="utama-9">Carta organisasi</e-t></a><a href="#eksa-osh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.500l8 3v6c0 5-3.500 8.500-8 10-4.500-1.500-8-5-8-10v-6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg><e-t data-e="utama-eksa">EKSA/OSH</e-t></a><a href="#inovasi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M8.500 15C6.500 13.500 5 11.500 5 9a7 7 0 0 1 14 0c0 2.500-1.500 4.500-3.500 6z"/><path d="M12 15v-4l-2-1.500M12 11l2-1.500"/></svg><e-t data-e="utama-11">Inovasi</e-t></a><a href="#projek"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.500" y="4" width="19" height="5" rx="1"/><path d="M4.500 9v11h15V9M9.500 13h5"/></svg><e-t data-e="utama-projek">Arkib projek tahun akhir</e-t></a><a href="#rakan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V8l6-4v17M9 21h12V11H9M13 15h1M17 15h1M13 18h1M17 18h1M5.500 11h1M5.500 14.500h1M5.500 18h1"/></svg><e-t data-e="utama-rakan">Rakan industri dan alumni</e-t></a></nav></div>
+<div class="band" id="terkini" hidden style="padding-bottom:0"><div class="in two"><div id="tUmum"><h2 data-e="utama-t1">Pengumuman terkini</h2><div></div></div><div id="tTakwim"><h2 data-e="utama-t2">Tarikh akan datang</h2><div style="margin-top:20px"></div></div></div></div>
+<div class="band"><div class="in tiga">
+<a href="#projek"><img data-i="kad-akademik" data-g="akademik" src="gambar/akademik.jpg" alt="Pelajar automotif KVAS menerangkan projek kepada pelawat pameran"><div><h2 data-e="utama-kp1">Arkib projek</h2><p data-e="utama-kp2">Projek tahun akhir pelajar mengikut tahun.</p></div></a>
+<a href="#inovasi"><img data-i="kad-inovasi" data-g="inovasi" src="gambar/inovasi.jpg" alt="Kit Car Safety Reminder versi 2 di dalam beg aluminium"><div><h2 data-e="utama-14">Inovasi</h2><p data-e="utama-15">Penyelidikan dan pembangunan teknologi, termasuk Car Safety Reminder.</p></div></a>
+<a href="#rakan"><img data-i="kad-pencapaian" data-g="pencapaian" src="gambar/pencapaian.jpg" alt="Pelajar KVAS menerima replika cek johan di atas pentas"><div><h2 data-e="utama-kr1">Industri dan alumni</h2><p data-e="utama-kr2">Kerjasama industri dan kisah graduan automotif.</p></div></a>
+</div></div>
+<style>
+.gal{background:var(--pucat)}.galatas{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-bottom:22px}
+.kawal{display:flex;gap:8px}.kawal button{min-height:48px;min-width:48px;padding:0 16px;border:2px solid var(--bt);border-radius:4px;background:var(--kertas);color:var(--bt);font-weight:600;cursor:pointer}.kawal button:hover{background:var(--biru);color:#fff}
+#rel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:4px}#rel::-webkit-scrollbar{display:none}
+#rel figure{flex:0 0 100%;margin:0;scroll-snap-align:start;scroll-snap-stop:always;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);background:var(--biru);color:#fff}
+#rel img{width:100%;height:clamp(340px,42vw,520px);object-fit:cover;object-position:50% 38%}
+#rel figcaption{padding:clamp(20px,3vw,40px);align-self:end}#rel figcaption b{display:block;font:700 clamp(1.4375rem,2.4vw*var(--f),1.875rem)/1.12 Saira,Arial,sans-serif;margin-bottom:10px}
+#titik{display:flex;justify-content:center;margin-top:10px}#titik button{width:44px;height:44px;padding:0;border:0;background:none;cursor:pointer}#titik button::before{content:"";display:block;width:14px;height:14px;margin:auto;border-radius:50%;border:2px solid var(--bt)}#titik [aria-current]::before{background:var(--merah);border-color:var(--merah)}
+@media(max-width:700px){#rel figure{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}#rel img{height:min(84vw,420px)}#rel figcaption{align-self:start}}
+</style>
+<div class="band gal" id="galeri" role="region" aria-roledescription="karusel" aria-label="Galeri gambar"><div class="in"><div class="galatas"><h2 data-e="utama-18">Galeri</h2><div class="kawal"><button id="gMain">Jeda</button><button id="gKiri" aria-label="Gambar sebelumnya">←</button><button id="gKanan" aria-label="Gambar seterusnya">→</button></div></div>
+<div id="rel" tabindex="0" aria-label="Gambar galeri, guna anak panah kiri dan kanan"></div><div id="titik"></div></div></div>
+<div class="pintu"><a href="#portal-pelajar"><h2 data-e="utama-pp1">Portal pelajar</h2><p data-e="utama-pp2">Takwim, projek tahun akhir dan EKSA/OSH.</p></a><a href="#hubungi"><h2 data-e="utama-21">Hubungi kami</h2><p data-e="utama-22">Telefon 04-733 3363</p></a></div>
+</section>
+
+<section id="v-profil" data-t="Profil program">
+<style>.kepala{padding-bottom:clamp(30px,4vw,52px)}.kepala p{margin:14px 0 0;font-size:1.1875rem}
+.fokus{list-style:none;margin:0;padding:0}.fokus li{padding:16px 0;border-top:1px solid var(--line);font:600 1.4375rem/1.2 Saira,Arial,sans-serif}.fokus li:last-child{border-bottom:1px solid var(--line)}
+dl.fakta{margin:0}dl.fakta div{display:grid;grid-template-columns:minmax(0,7em) minmax(0,1fr);gap:16px;overflow-wrap:anywhere;padding:14px 0;border-top:1px solid #ffffff55}dt{font-weight:600}dd{margin:0}
+@media(max-width:480px){dl.fakta div{grid-template-columns:minmax(0,1fr);gap:0}}</style>
+<div class="band biru kepala"><div class="in"><h1 data-e="profil-1">Profil program</h1><p data-e="profil-2">Program Teknologi Automotif, Kolej Vokasional Alor Setar</p></div></div>
+<div class="band"><div class="in two"><div><h2 style="margin-bottom:18px" data-e="profil-3">Pendidikan dan latihan automotif berasaskan kemahiran</h2>
+<p data-e="profil-4">Program Teknologi Automotif Kolej Vokasional Alor Setar merupakan program pendidikan dan latihan teknikal serta vokasional (TVET).</p>
+<p data-e="profil-5">Portal ini menghimpunkan maklumat program, pengumuman, EKSA/OSH, inovasi dan projek pelajar di satu tempat.</p>
+<a class="btn" href="#carta" data-e="profil-6">Lihat carta organisasi</a></div>
+<div><h3 style="margin-bottom:14px" data-e="profil-7">Penekanan program</h3><ul class="fokus"><li data-e="profil-8">Pembangunan pengetahuan</li><li data-e="profil-9">Kemahiran teknikal</li><li data-e="profil-10">Profesionalisme</li><li data-e="profil-11">Teknologi automotif semasa</li></ul></div></div></div>
+<div class="band biru"><div class="in two"><h2 data-e="profil-12">Maklumat ringkas</h2><dl class="fakta"><div><dt data-e="profil-13">Institusi</dt><dd data-e="profil-14">Kolej Vokasional Alor Setar (KVAS)</dd></div><div><dt data-e="profil-15">Jabatan</dt><dd data-e="profil-16">Teknologi Mekanikal dan Pembuatan</dd></div><div><dt data-e="profil-17">Peringkat</dt><dd data-e="profil-18">SVM, DVM dan SKM</dd></div><div><dt data-e="profil-19">Moto</dt><dd lang="en" data-e="profil-20">Advancing Skills For The Future</dd></div></dl></div></div>
+</section>
+
+<section id="v-carta" data-t="Carta organisasi">
+<style>.carta-g{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}#pokok{display:flex;flex-wrap:wrap;justify-content:center;gap:32px 24px}#pokok .tiada{width:100%}#pokok figure{margin:0;flex:0 1 calc(50% - 12px)}#pokok figcaption{padding-top:12px;text-align:center}#pokok figcaption b{display:block;font-size:1.1875rem;line-height:1.3}@media(max-width:640px){#pokok figure{flex-basis:100%}}
+.carta-g img{width:100%;height:auto;border:1px solid var(--line);border-radius:6px;background:#fff}
+.tiada{padding:clamp(28px,5vw,60px);background:var(--pucat);border-radius:6px;text-align:center}.tiada p{margin:0 auto}
+.muat{display:none;border:0;cursor:pointer;margin-bottom:20px}.admin .muat{display:inline-flex}
+#besar{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0a0f1af2;color:#fff}#besar[open]{display:flex;flex-direction:column}#besar button{align-self:flex-end;margin:10px 14px;min-height:46px;padding:0 20px;border:0;border-radius:4px;background:#fff;color:#062f96;font-weight:600;cursor:pointer}
+#besar div{flex:1;overflow:auto;padding:0 14px}#besar img{margin:auto;max-width:100%;max-height:100%;object-fit:contain}#besar.luas img{max-width:none;max-height:none;width:max(100%,1100px);background:#fff}#besar p{margin:0;padding:12px 18px 18px;max-width:none;text-align:center}</style>
+<div class="band biru kepala"><div class="in"><h1 data-e="carta-1">Carta organisasi</h1><p data-e="carta-2">Struktur pentadbiran Program Teknologi Automotif</p></div></div>
+<div class="band"><div class="in"><button class="btn muat" id="muatCarta">Tambah gambar carta</button><div id="pokok"></div></div></div>
+</section>
+
+<section id="v-eksa-osh" data-t="EKSA/OSH">
+<style>
+.lima{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.lima li{background:var(--biru);color:#fff;padding:22px 18px 26px;border-radius:4px}.lima b{display:block;font:700 1.5rem/1.15 Saira,Arial,sans-serif;margin-bottom:10px}
+.unsur{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}.unsur li{padding:12px 18px;background:var(--kertas);color:var(--ink);border-radius:4px;font-weight:600}
+.jaga{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 44px;margin-top:20px}.jaga div{padding:18px 0;border-top:1px solid var(--line)}.jaga h3{margin-bottom:6px}.jaga p{margin:0}
+.cemas{background:var(--merah);color:#fff}.cemas :focus-visible{outline-color:#fff}.cemas ol{margin:0;padding-left:1.3em;font-size:1.1875rem}.cemas li{padding:6px 0 6px 6px}.cemas .besar{font:700 clamp(4rem,11vw,8rem)/1 Saira,Arial,sans-serif;margin:12px 0 0}
+@media(max-width:900px){.lima{grid-template-columns:minmax(0,1fr)}.lima li{padding:16px 18px}.lima b{margin-bottom:4px}}
+</style>
+<div class="band biru kepala"><div class="in"><h1 data-e="eksa-1">EKSA/OSH</h1><p data-e="eksa-2">Bengkel yang teratur, bersih dan selamat</p></div></div>
+<div class="band"><div class="in"><h2 data-e="eksa-3">EKSA bermula dengan lima amalan harian</h2><p style="margin-top:14px" data-e="eksa-4">Ekosistem Kondusif Sektor Awam (EKSA) ialah penjenamaan semula Amalan 5S dalam sektor awam.</p>
+<ol class="lima"><li><b data-e="eksa-5">Sisih</b><e-t data-e="eksa-6">Asingkan alat dan bahan yang tidak diperlukan, kemudian keluarkan dari ruang kerja.</e-t></li><li><b data-e="eksa-7">Susun</b><e-t data-e="eksa-8">Letakkan setiap alat di tempat berlabel supaya mudah diambil dan dipulangkan.</e-t></li><li><b data-e="eksa-9">Sapu</b><e-t data-e="eksa-10">Bersihkan lantai, meja kerja dan mesin. Lap tumpahan minyak dengan segera.</e-t></li><li><b data-e="eksa-11">Seragam</b><e-t data-e="eksa-12">Gunakan label, warna dan jadual tugas yang sama di semua bengkel.</e-t></li><li><b data-e="eksa-13">Sentiasa amal</b><e-t data-e="eksa-14">Jadikan amalan ini rutin harian dan semak secara berkala.</e-t></li></ol></div></div>
+<div class="band" style="background:var(--pucat)"><div class="in two"><h2 data-e="eksa-15">Elemen baharu dalam EKSA</h2><ul class="unsur"><li data-e="eksa-16">Imej korporat</li><li data-e="eksa-17">Kreativiti dan inovasi</li><li data-e="eksa-18">Amalan hijau</li><li data-e="eksa-19">Persekitaran kondusif</li><li data-e="eksa-20">Kepelbagaian agensi</li></ul></div></div>
+<style>.aktiviti{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:26px 24px;margin-top:22px}.aktiviti figure{margin:0}.aktiviti button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}.aktiviti img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}.aktiviti figcaption{padding-top:10px}.aktiviti b{display:block;font-size:1.1875rem}</style>
+<div class="band" id="aktivitiEksa"><div class="in"><h2 data-e="eksa-aktiviti">Aktiviti EKSA/OSH</h2><button class="btn muat" id="muatEksa" style="margin:18px 0 0">Tambah gambar aktiviti</button><div class="aktiviti" id="gambarEksa"></div></div></div>
+<div class="band"><div class="in"><h2 data-e="eksa-21">Keselamatan di bengkel automotif</h2><div class="jaga"><div><h3 data-e="eksa-22">Pakaian dan perlindungan</h3><p data-e="eksa-23">Pakai kasut keselamatan, baju bengkel dan pelindung yang sesuai dengan kerja. Ikat rambut dan tanggalkan aksesori.</p></div><div><h3 data-e="eksa-24">Mengangkat kenderaan</h3><p data-e="eksa-25">Sokong kenderaan dengan jek stand di permukaan rata. Jangan masuk ke bawah kenderaan yang disokong oleh jek sahaja.</p></div><div><h3 data-e="eksa-26">Bahan mudah terbakar</h3><p data-e="eksa-27">Jauhkan petrol dan pelarut daripada api atau percikan. Pastikan pengudaraan baik apabila enjin dihidupkan.</p></div><div><h3 data-e="eksa-28">Sistem elektrik</h3><p data-e="eksa-29">Tanggalkan terminal bateri sebelum kerja elektrik. Jangan sentuh komponen voltan tinggi kenderaan hibrid atau elektrik tanpa penyeliaan pensyarah yang terlatih.</p></div><div><h3 data-e="eksa-30">Alat dan mesin</h3><p data-e="eksa-31">Periksa alat sebelum guna. Kendalikan mesin hanya selepas diberi latihan dan kebenaran.</p></div><div><h3 data-e="eksa-32">Sisa bengkel</h3><p data-e="eksa-33">Kumpulkan minyak terpakai, penapis dan bateri lama dalam bekas berlabel. Jangan buang ke dalam longkang.</p></div></div>
+<p class="soft" style="margin-top:18px" data-e="eksa-34">Panduan asas sahaja. Ikut peraturan bengkel KVAS dan arahan pensyarah bertugas.</p></div></div>
+<div class="band cemas"><div class="in two"><div><h2 data-e="eksa-35">Jika berlaku kecemasan</h2><p class="besar">999</p></div><ol><li data-e="eksa-36">Hentikan kerja dan matikan mesin jika selamat berbuat demikian.</li><li data-e="eksa-37">Maklumkan pensyarah bertugas dengan segera.</li><li data-e="eksa-38">Hubungi 999 jika ada kecederaan serius atau kebakaran.</li><li data-e="eksa-39">Jangan alihkan mangsa kecuali tempat itu berbahaya.</li><li data-e="eksa-40">Laporkan semua kemalangan dan kejadian nyaris.</li></ol></div></div>
+<div class="band"><div class="in two"><div><h2 data-e="eksa-41">OSH ialah tanggungjawab bersama</h2><p style="margin-top:14px" data-e="eksa-42">OSH bermaksud keselamatan dan kesihatan pekerjaan. Rujukan utamanya ialah Akta Keselamatan dan Kesihatan Pekerjaan 1994 (Akta 514), dengan pindaan yang berkuat kuasa pada 1 Jun 2024.</p></div>
+<ul style="margin:0;padding-left:1.1em"><li data-e="eksa-43">Majikan wajib menjalankan pentaksiran risiko dan melaksanakan kawalan risiko.</li><li data-e="eksa-44">Majikan perlu menyediakan pelan kecemasan di tempat kerja.</li><li data-e="eksa-45">Tempat kerja dengan lima pekerja atau lebih perlu melantik penyelaras OSH, jika tidak diwajibkan melantik pegawai keselamatan dan kesihatan.</li></ul></div>
+<div class="in"><p class="soft" style="margin-top:26px">Rujukan: <a href="https://sandakan.anm.gov.my/images/JANM/AO/Sabah/Sandakan/06-Muat-Turun/Nota/GARIS_PANDUAN_EKSA_EDISI_3_15032021.pdf">Garis panduan EKSA, Jabatan Akauntan Negara</a>, <a href="https://dosh.gov.my/wp-content/uploads/2025/03/Akta-514-Edisi-Cetakan-Semula-1.6.2024_BM.pdf">Akta 514, JKKP</a>, <a href="https://dosh.gov.my/wp-content/uploads/2025/02/Bookmark_OSH_Coordinator.pdf">Penyelaras OSH, JKKP</a></p></div></div>
+</section>
+
+
+
+<section id="v-inovasi" data-t="Inovasi">
+<style>.csr{align-items:center}.csr img{width:100%;border-radius:4px}.fungsi{margin:0;padding:0;list-style:none}.fungsi li{padding:14px 0;border-top:1px solid var(--line)}.fungsi b{display:block;font-size:1.1875rem}.anugerah h3{font-size:2.125rem;margin-bottom:8px}</style>
+<div class="band biru kepala"><div class="in"><h1 data-e="inovasi-1">Inovasi</h1><p data-e="inovasi-2">Penyelidikan dan pembangunan teknologi oleh pelajar automotif KVAS</p></div></div>
+<div class="band"><div class="in two csr"><img data-i="inovasi-projek" src="gambar/inovasi.jpg" alt="Kit Car Safety Reminder versi 2 dengan tablet, penderia dan motor tingkap"><div><h2 data-e="inovasi-3">Car Safety Reminder mengingatkan pemandu ketika mengisi minyak</h2><p style="margin-top:16px" data-e="inovasi-4">Peranti keselamatan ini menggunakan penderia gas petrol dan kualiti udara, dengan bacaan pada paparan digital.</p>
+<ul class="fungsi"><li><b data-e="inovasi-5">Memberi peringatan</b><e-t data-e="inovasi-6">Pemandu diingatkan supaya tidak menggunakan telefon ketika mengisi minyak.</e-t></li><li><b data-e="inovasi-7">Menutup tingkap</b><e-t data-e="inovasi-8">Tingkap yang terbiar terbuka ditutup secara automatik.</e-t></li><li><b data-e="inovasi-9">Mematikan enjin</b><e-t data-e="inovasi-10">Enjin dimatikan secara automatik jika pemandu terlupa.</e-t></li></ul>
+<p class="soft"><e-t data-e="inovasi-11">Sumber: </e-t><a href="https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/car-safety-reminder-tingkat-ciri-keselamatan-kenderaan/" data-e="inovasi-12">Berita RTM, 16 Julai 2023</a></p></div></div></div>
+<div class="band biru"><div class="in two csr"><div class="anugerah"><h2 style="margin-bottom:26px" data-e="inovasi-13">Pencapaian</h2><h3 data-e="inovasi-14">Emas, 2023</h3><p data-e="inovasi-15">Pertandingan Inovasi dan Robotik INORO TVET ’23 di Kulim, untuk Car Safety Reminder.</p><h3 style="margin-top:28px" data-e="inovasi-16">Johan, 2024</h3><p data-e="inovasi-17">Innovation Development Through Educational Activities (IDEA24), kategori murid sekolah, bidang teknologi mekanikal.</p></div><img data-i="inovasi-hadiah" src="gambar/pencapaian.jpg" alt="Penyampaian hadiah johan IDEA24 kepada pelajar KVAS"></div></div>
+</section>
+
+
+
+<section id="v-portal" data-t="Portal pelajar">
+<style>.pautan{list-style:none;margin:18px 0 0;padding:0}.pautan a{display:block;padding:15px 0;border-top:1px solid var(--line);font-weight:600;font-size:1.1875rem;text-decoration:none}.pautan a:hover{text-decoration:underline}.pautan span{display:block;font-weight:400;font-size:1rem;color:var(--soft)}</style><div class="band biru kepala"><div class="in"><h1 data-e="pp-1">Portal pelajar</h1><p data-e="pp-2">Semua yang diperlukan untuk belajar di satu tempat</p></div></div><div class="band" id="portal-pelajar"><div class="in two"><ul class="pautan" style="margin:0"><li><a href="#pengumuman"><e-t data-e="pp-b">Pengumuman dan takwim</e-t><span data-e="pp-bb">Makluman terkini dan tarikh penting</span></a></li></ul><ul class="pautan" style="margin:0"><li><a href="#projek"><e-t data-e="pp-d">Arkib projek tahun akhir</e-t><span data-e="pp-db">Rujukan projek pelajar terdahulu</span></a></li><li><a href="#eksa-osh"><e-t data-e="pp-e">EKSA/OSH</e-t><span data-e="pp-eb">Peraturan dan keselamatan bengkel</span></a></li><li><a href="#rakan"><e-t data-e="pp-f">Rakan industri dan alumni</e-t><span data-e="pp-fb">Kerjasama industri dan kisah graduan</span></a></li></ul></div></div>
+</section>
+
+<section id="v-pengumuman" data-t="Pengumuman dan takwim">
+<style>
+.umum{list-style:none;margin:20px 0 0;padding:0}.umum>li{padding:20px 0;border-top:1px solid var(--line)}.umum h3{margin:4px 0 6px}.umum p{margin:0 0 8px;white-space:pre-line}.umum time{font-size:.9375rem;color:var(--soft);font-weight:600}
+.takwim{list-style:none;margin:0 0 28px;padding:0}.takwim li{display:grid;grid-template-columns:4.6rem minmax(0,1fr);gap:18px;align-items:start;padding:14px 0;border-top:1px solid var(--line)}.takwim .hari{padding:9px 4px;text-align:center;background:var(--biru);color:#fff;border-radius:4px;font:700 1.75rem/1 Saira,Arial,sans-serif}.takwim .hari small{display:block;font:600 .875rem/1.2 Barlow,Arial,sans-serif;margin-top:4px}.takwim .kini{background:var(--merah)}.takwim b{display:block;font-size:1.1875rem;line-height:1.25}
+.bulan-t{margin:22px 0 10px}#lepas summary{min-height:44px;cursor:pointer;font-weight:600;color:var(--bt);padding:10px 0}.nota{padding:26px;background:var(--pucat);border-radius:6px}
+.gbr{display:block;max-width:100%;margin:12px 0;padding:0;border:0;background:none;cursor:zoom-in}.gbr img{width:auto;max-width:100%;max-height:380px;border-radius:4px}.takwim .gbr{margin-bottom:0}.takwim .gbr img,#terkini .gbr img{max-height:230px}
+.semua{font-weight:600;display:inline-block;padding:10px 0}
+</style><div class="band biru kepala"><div class="in"><h1 data-e="umum-1">Pengumuman dan takwim</h1><p data-e="umum-2">Makluman terkini dan tarikh penting program</p></div></div>
+<div class="band"><div class="in two"><div><h2 data-e="umum-3">Pengumuman</h2><button class="btn muat" data-tambah="pengumuman" style="margin:18px 0 0">Tambah pengumuman</button><div id="umum"></div></div><div><h2 data-e="umum-4">Takwim</h2><button class="btn muat" data-tambah="takwim" style="margin:18px 0 0">Tambah tarikh</button><div id="takwim"></div></div></div></div>
+</section>
+
+<section id="v-projek" data-t="Arkib projek tahun akhir">
+<style>.tapis[hidden]{display:none!important}.tapis{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:14px;margin-bottom:22px}label{font-weight:600;display:block}input,select{width:100%;min-height:48px;margin-top:6px;padding:8px 12px;border:1px solid #7c88a6;border-radius:4px;background:var(--kertas);color:var(--ink);font-size:1.0625rem}
+.senarai{list-style:none;margin:0;padding:0}.senarai li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px;padding:16px 0;border-top:1px solid var(--line)}.senarai li>div{flex:1 1 260px}.senarai b{display:block;font-size:1.1875rem}
+@media(max-width:560px){.tapis{grid-template-columns:minmax(0,1fr)}}</style>
+<style>.projek{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:36px 28px}.projek article{border-top:3px solid var(--bt);padding-top:16px}.projek img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:4px;margin-bottom:14px}.projek h3{margin:2px 0 8px}.projek p{margin:0 0 8px}</style><div class="band biru kepala"><div class="in"><h1 data-e="projek-1">Arkib projek tahun akhir</h1><p data-e="projek-2">Rujukan projek dan inovasi pelajar mengikut tahun</p></div></div>
+<div class="band"><div class="in"><button class="btn muat" data-tambah="projek">Tambah projek</button><div class="tapis" id="tapisProjek" hidden><label for="qp">Cari projek<input id="qp" type="search" placeholder="Tajuk, pelajar atau penyelia"></label><label for="thn">Tahun<select id="thn"></select></label></div><div id="projek" aria-live="polite"></div></div></div>
+</section>
+
+<section id="v-rakan" data-t="Rakan industri dan alumni">
+<style>.rakan{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px}.rakan li{padding:20px;border:1px solid var(--line);border-radius:6px}.rakan img{width:100%;height:96px;object-fit:contain;background:#fff;border-radius:4px;padding:8px;margin-bottom:14px}.rakan h3{margin-bottom:4px}.rakan p{margin:0 0 6px}
+.alumni{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:28px 40px;margin-top:22px}.alumni article{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:start}.alumni img{width:120px;height:140px;object-fit:cover;border-radius:4px}.alumni article:not(:has(img)){grid-template-columns:minmax(0,1fr)}.alumni p{margin:4px 0 8px}@media(max-width:480px){.alumni img{width:88px;height:106px}}</style><div class="band biru kepala"><div class="in"><h1 data-e="rakan-1">Rakan industri dan alumni</h1><p data-e="rakan-2">Kerjasama dengan industri dan pencapaian graduan automotif</p></div></div>
+<div class="band"><div class="in"><h2 data-e="rakan-3">Rakan industri</h2><button class="btn muat" data-tambah="rakan" style="margin:18px 0 0">Tambah rakan industri</button><div id="rakan"></div></div></div>
+<div class="band" style="background:var(--pucat)"><div class="in"><h2 data-e="rakan-4">Alumni</h2><button class="btn muat" data-tambah="alumni" style="margin:18px 0 0">Tambah alumni</button><div id="alumni"></div></div></div>
+<div class="band biru"><div class="in two"><h2 data-e="rakan-5">Mahu bekerjasama atau berkongsi kisah anda?</h2><p data-e="rakan-6" style="font-size:1.1875rem">Hubungi Program Teknologi Automotif di talian 04-733 3363.</p></div></div>
+</section>
+
+<section id="v-carian" data-t="Carian">
+<div class="band biru kepala"><div class="in"><h1 data-e="carian-1">Cari dalam portal</h1><label for="cari" style="margin-top:20px;max-width:640px">Kata kunci<input id="cari" type="search" placeholder="Contoh: diploma, inovasi, markah"></label></div></div>
+<div class="band"><div class="in"><ul class="senarai" id="hasil" aria-live="polite"></ul></div></div>
+</section>
+
+<section id="v-admin" data-t="Log masuk admin">
+<style>.masuk{max-width:440px}.masuk .btn{border:0;cursor:pointer;margin-top:18px;width:100%}.masuk .lihat{display:flex;align-items:center;gap:10px;margin-top:12px;font-weight:500}.masuk input[type=checkbox]{width:22px;min-height:22px;margin:0}.ralat{color:var(--ralat);font-weight:600;margin:12px 0 0;min-height:1.5em}</style>
+<div class="band biru kepala"><div class="in"><h1>Log masuk admin</h1><p>Untuk mengemas kini kandungan portal</p></div></div>
+<div class="band"><div class="in"><form class="masuk" id="borangMasuk"><label for="kunci">Kata laluan<input id="kunci" type="password" autocomplete="current-password" required></label><label class="lihat" for="lihatKunci"><input id="lihatKunci" type="checkbox">Tunjuk kata laluan</label><button class="btn">Log masuk</button><p class="ralat" id="ralatMasuk" role="alert"></p></form></div></div>
+</section>
+</main>
+
+<style>footer{background:var(--gelap);color:#fff}footer a{color:#fff}footer .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:32px}footer h2{font-size:1.5rem;margin-bottom:12px}footer p{margin:0 0 6px}footer nav a{display:block;padding:6px 0}footer :focus-visible{outline-color:#fff}@media(max-width:760px){footer .in{grid-template-columns:minmax(0,1fr)}}</style>
+<footer class="band" id="hubungi"><div class="in"><div><h2 data-e="kaki-1">Program Teknologi Automotif</h2><p data-e="kaki-2">Kolej Vokasional Alor Setar</p><p lang="en" data-e="kaki-3">Advancing Skills For The Future</p><p style="margin-top:20px" data-e="kaki-4">© 2026 Program Teknologi Automotif KVAS</p></div>
+<div><h2 data-e="kaki-5">Hubungi kami</h2><p><e-t data-e="kaki-6">Telefon: </e-t><a href="tel:+6047333363" data-e="kaki-7">04-733 3363</a></p><p data-e="kaki-8">Jalan Stadium, 05100 Alor Setar, Kedah</p><p><a href="https://www.google.com/maps/search/?api=1&query=Kolej+Vokasional+Alor+Setar" data-e="kaki-9">Buka di Google Maps</a></p></div>
+<nav aria-label="Pautan pantas"><h2 data-e="kaki-10">Pautan pantas</h2><a href="#eksa-osh" data-e="kaki-eksa">EKSA/OSH</a><a href="#pengumuman" data-e="kaki-umum">Pengumuman dan takwim</a><a href="#admin">Log masuk admin</a></nav></div></footer>
+
+<style>
+#alat{position:fixed;z-index:10;left:50%;bottom:12px;transform:translateX(-50%);display:flex;gap:6px;align-items:center;max-width:calc(100vw - 16px);padding:8px;background:var(--gelap);color:#fff;border-radius:8px;box-shadow:0 8px 28px #0006}
+#alat[hidden],#panel[hidden],#mesej[hidden]{display:none}
+#alat button,#panel button{min-height:44px;padding:0 14px;border-radius:4px;border:1px solid #8fa3d8;background:transparent;color:inherit;font-weight:600;cursor:pointer;white-space:nowrap}
+#alat button[aria-pressed=true]{background:#fff;color:#041f66}#alat .utama{background:var(--merah);border-color:var(--merah)}#alat button:disabled,#panel button:disabled{opacity:.4;cursor:default}#alat :focus-visible{outline-color:#fff}
+.admin body{padding-bottom:84px}
+.edit [data-e]{outline:1.5px dashed #e0565d;outline-offset:3px;cursor:text;min-width:1ch}.edit [data-e]:hover{outline-style:solid}.edit [data-e]:focus{outline:3px solid var(--merah);background:var(--kertas);color:var(--ink)!important}
+.edit [data-i]{outline:3px dashed var(--merah);outline-offset:-3px;cursor:pointer}
+#panel{position:fixed;z-index:9;inset:0 0 0 auto;width:min(100vw,500px);display:flex;flex-direction:column;background:var(--kertas);color:var(--ink);box-shadow:-8px 0 30px #0004}
+#panel>header{position:static;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border:0}#panel>header h2{font-size:1.5rem}
+#tab{padding:0 16px 14px;border-bottom:1px solid var(--line)}#tab button{flex:none;border-color:transparent;color:var(--bt)}#tab [aria-pressed=true]{background:var(--biru);color:#fff}
+#isi{flex:1;overflow:auto;padding:18px 16px 100px}#isi p{font-size:0.9375rem;color:var(--soft)}#isi fieldset{margin:0 0 18px;padding:14px;border:1px solid var(--line);border-radius:6px}#isi legend{font-weight:700;padding:0 6px}#isi label{margin-bottom:12px;font-size:0.9375rem}#isi input[type=range]{padding:0;accent-color:var(--bt)}
+#isi img{width:100%;height:170px;object-fit:cover;border-radius:4px;margin-bottom:12px;background:var(--pucat)}#isi img.penuh{object-fit:contain}
+#isi .row{gap:8px}#isi button{color:var(--bt);border-color:var(--bt)}#isi button.isi{background:var(--biru);color:#fff}#isi button.buang{color:var(--ralat);border-color:var(--ralat)}
+#isi textarea{width:100%;min-height:120px;margin-top:6px;padding:10px 12px;border:1px solid #7c88a6;border-radius:4px;font:inherit;font-size:1.0625rem;background:var(--kertas);color:var(--ink)}
+#mesej{position:fixed;z-index:11;left:50%;bottom:86px;transform:translateX(-50%);width:max-content;max-width:min(520px,calc(100vw - 32px));padding:13px 18px;background:#10172b;color:#fff;border-radius:6px;font-weight:500}
+@media(max-width:620px){#alat{gap:4px;padding:6px}#alat button{padding:0 9px;font-size:0.9375rem}}
+</style>
+<div id="alat" role="toolbar" aria-label="Alat admin" hidden><button id="aEdit" aria-pressed="true">Edit teks</button><button id="aPanel" aria-expanded="false">Panel</button><button id="aUndo" disabled>Undur</button><button id="aSimpan" class="utama">Simpan</button><button id="aKeluar">Keluar</button></div>
+<aside id="panel" role="dialog" aria-label="Panel admin" hidden><header><h2>Panel admin</h2><button id="pTutup">Tutup</button></header><div id="tab"></div><div id="isi"></div></aside>
+<div id="mesej" role="status" hidden></div>
+<input id="fail" type="file" accept="image/*" hidden>
+<dialog id="besar" aria-label="Paparan gambar"><button id="besarTutup">Tutup</button><div><img id="besarImej" alt=""></div><p id="besarTeks"></p></dialog>
+<script src="tetapan.js"></script>
+<script id="data-portal">
+/* ===== KANDUNGAN YANG BOLEH DIKEMAS KINI =====
+   Cara mudah: log masuk sebagai admin di bahagian bawah portal. */
+const KANDUNGAN = {
+  versi: 1,
+  teks: {},  // teks yang diubah oleh admin
+  imej: {},  // gambar yang diubah oleh admin
+
+  // Gambar berubah di atas halaman Utama DAN galeri karusel: satu baris bagi setiap gambar.
+  // Gambar baharu: simpan dalam folder "gambar" di sebelah fail ini, kemudian tulis "gambar/nama-fail.jpg".
+  // "fokus" (pilihan): bahagian gambar yang dikekalkan, 0% kiri hingga 100% kanan.
+  // "fokusY" (pilihan): 0% atas hingga 100% bawah.
+  galeri: [
+    { gambar: "pintu", fokus: "82%", fokusY: "72%", tajuk: "Kolej Vokasional Alor Setar", keterangan: "Pintu masuk utama kampus KVAS." },
+    { gambar: "akademik", fokus: "60%", fokusY: "35%", tajuk: "Pameran inovasi", keterangan: "Pelajar automotif menerangkan projek kepada pelawat." },
+    { gambar: "inovasi", fokusY: "45%", tajuk: "Car Safety Reminder V2", keterangan: "Kit demonstrasi dengan paparan tablet, penderia dan motor tingkap." },
+    { gambar: "pencapaian", fokus: "70%", fokusY: "30%", tajuk: "Johan IDEA24", keterangan: "Pelajar KVAS menerima hadiah johan pada tahun 2024." }
+  ],
+  galeriSaat: 5, // tempoh setiap gambar, dalam saat
+
+  // Gambar carta organisasi dan gambar aktiviti EKSA/OSH: muat naik melalui log masuk admin
+  cartaSenarai: [],
+  eksa: [],
+
+  // Senarai berikut diurus melalui log masuk admin
+  pengumuman: [],
+  takwim: [],
+  projek: [],
+  rakan: [],
+  alumni: []
+};
+</script>
+<script>
+(async()=>{
+const SUMBER='<!DOCTYPE html>\n'+document.documentElement.outerHTML.replace(/^<html[^>]*>/,'<html lang="ms">'); // salinan asal untuk "Simpan"
+const $=i=>document.getElementById(i),$$=q=>[...document.querySelectorAll(q)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const web=u=>/^https?:\/\//i.test(u||'')?esc(u):'';
+const klon=o=>Array.isArray(o)?o.map(klon):o&&typeof o=='object'?Object.fromEntries(Object.entries(o).map(([k,v])=>[k,klon(v)])):o;
+// Versi GitHub: kandungan terkini dibaca daripada kandungan.json, dan admin disemak oleh Apps Script
+const JAUH=typeof window.PORTAL_PELAYAN=='string',PELAYAN=JAUH?window.PORTAL_PELAYAN.trim():'';
+if(JAUH)try{const j=await fetch('kandungan.json',{cache:'no-cache',signal:AbortSignal.timeout(8000)});if(j.ok)Object.assign(KANDUNGAN,await j.json())}catch{}
+// Kandungan daripada versi lama: satu carta menjadi senarai, medan yang sudah dibuang digugurkan
+const kemas=o=>{if(o.cartaGambar?.src){const a=o.cartaGambar.alt||'';o.cartaSenarai=[{gambar:o.cartaGambar.src,tajuk:a=='Carta organisasi Program Teknologi Automotif KVAS'?'':a,keterangan:''},...(o.cartaSenarai||[])]}
+ for(const k of['cartaGambar','carta','pensyarah','markah','bahan','portalPdp','semester'])delete o[k];return o};
+kemas(KANDUNGAN);let TERBIT=klon(KANDUNGAN);let K=klon(KANDUNGAN);
+let admin=false;
+const TEKS={},IMEJ={},ASALG={};
+$$('[data-e]').forEach(e=>TEKS[e.dataset.e]=e.textContent);
+$$('[data-i]').forEach(e=>IMEJ[e.dataset.i]={src:e.src,alt:e.alt});
+$$('[data-g]').forEach(e=>ASALG[e.dataset.g]??=e.src);
+const sumber=g=>Object.hasOwn(ASALG,g.gambar)?ASALG[g.gambar]:g.gambar,pos=g=>(g.fokus||'50%')+' '+(g.fokusY||'38%');
+const tenang=matchMedia('(prefers-reduced-motion:reduce)').matches,tempoh=()=>Math.max(2,+K.galeriSaat||5)*1000;
+
+/* ---------- Paparan ---------- */
+const lukisTeks=()=>{$$('[data-e]').forEach(e=>{const t=K.teks[e.dataset.e]??TEKS[e.dataset.e];if(e.textContent!==t)e.textContent=t;
+  if(e.protocol=='tel:'){const d=t.replace(/[^\d+]/g,'');e.href='tel:'+(d[0]=='0'?'+6'+d:d)}});
+ $$('[data-i]').forEach(e=>{const m=K.imej[e.dataset.i]||IMEJ[e.dataset.i];if(e.src!==m.src)e.src=m.src;e.alt=m.alt})};
+const lukisCarta=()=>$('pokok').innerHTML=K.cartaSenarai.length?K.cartaSenarai.map((c,i)=>`<figure><button class="carta-g" data-n="${i}" aria-label="Besarkan: ${esc(c.tajuk||'carta organisasi')}"><img src="${esc(c.gambar)}" alt="${esc(c.keterangan||c.tajuk||'Carta organisasi')}"></button>${c.tajuk||c.keterangan?`<figcaption>${c.tajuk?`<b>${esc(c.tajuk)}</b>`:''}${esc(c.keterangan)}</figcaption>`:''}</figure>`).join(''):'<div class="tiada"><p>Carta organisasi belum dimuat naik.</p></div>';
+const lukisEksa=()=>{$('aktivitiEksa').hidden=!K.eksa.length&&!admin;
+ $('gambarEksa').innerHTML=K.eksa.map((g,i)=>`<figure><button data-n="${i}" aria-label="Besarkan gambar: ${esc(g.tajuk||'aktiviti')}"><img loading="lazy" src="${esc(g.gambar)}" alt="${esc(g.keterangan||g.tajuk||'Aktiviti EKSA/OSH')}"></button>${g.tajuk||g.keterangan?`<figcaption>${g.tajuk?`<b>${esc(g.tajuk)}</b>`:''}${esc(g.keterangan)}</figcaption>`:''}</figure>`).join('')};
+const besarkan=(src,alt,teks,luas)=>{$('besarImej').src=src;$('besarImej').alt=alt;$('besarTeks').textContent=teks;$('besar').classList.toggle('luas',!!luas);$('besar').showModal()};
+$('besarTutup').onclick=()=>$('besar').close();$('besar').onclick=e=>{if(e.target.tagName=='DIV')$('besar').close()};
+$('pokok').onclick=e=>{const b=e.target.closest('button');if(b){const c=K.cartaSenarai[b.dataset.n];besarkan(c.gambar,c.keterangan||c.tajuk||'Carta organisasi',c.tajuk,true)}};
+$('gambarEksa').onclick=e=>{const b=e.target.closest('button');if(b){const g=K.eksa[b.dataset.n];besarkan(g.gambar,g.keterangan||g.tajuk,[g.tajuk,g.keterangan].filter(Boolean).join('. '))}};
+// Tarikh disimpan sebagai TTTT-BB-HH dan dibaca sebagai tarikh tempatan
+const BLN=['Januari','Februari','Mac','April','Mei','Jun','Julai','Ogos','September','Oktober','November','Disember'];
+const tkh=t=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(t||'');return m?new Date(+m[1],m[2]-1,+m[3]):null};
+const penuh=t=>{const x=tkh(t);return x?`${x.getDate()} ${BLN[x.getMonth()]} ${x.getFullYear()}`:''};
+const kiniISO=(n=new Date())=>[n.getFullYear(),String(n.getMonth()+1).padStart(2,'0'),String(n.getDate()).padStart(2,'0')].join('-');
+const pautLuar=(u,t)=>web(u)?`<a href="${web(u)}" target="_blank" rel="noopener">${t}</a>`:'',nota=t=>`<div class="nota" style="margin-top:20px">${t}</div>`;
+const gbr=g=>g.gambar?`<button class="gbr" aria-label="Besarkan gambar: ${esc(g.tajuk)}"><img loading="lazy" src="${esc(g.gambar)}" alt="${esc(g.tajuk)}"></button>`:'';
+document.addEventListener('click',e=>{const m=e.target.closest('.gbr')?.firstElementChild;if(m)besarkan(m.src,m.alt,m.alt)});
+const umumLi=g=>`<li><time datetime="${esc(g.tarikh)}">${penuh(g.tarikh)}</time><h3>${esc(g.tajuk)}</h3>${g.butiran?`<p>${esc(g.butiran)}</p>`:''}${gbr(g)}${pautLuar(g.pautan,'Maklumat lanjut')}</li>`;
+const akhir=g=>g.tamat>g.mula?g.tamat:g.mula;
+const takwimLi=g=>{const x=tkh(g.mula),h=kiniISO(),k=g.mula<=h&&akhir(g)>=h;return`<li><div class="hari ${k?'kini':''}">${x?x.getDate():'?'}<small>${x?BLN[x.getMonth()].slice(0,3):''}</small></div><div><b>${esc(g.tajuk)}</b>${[k?(akhir(g)>g.mula?'Sedang berlangsung':'Hari ini'):'',akhir(g)>g.mula?`${penuh(g.mula)} hingga ${penuh(g.tamat)}`:penuh(g.mula),esc(g.tempat)].filter(Boolean).join(', ')}${gbr(g)}</div></li>`};
+const lukisUmum=()=>{const h=kiniISO(),U=[...K.pengumuman].sort((a,b)=>(b.tarikh||'').localeCompare(a.tarikh||'')),T=[...K.takwim].sort((a,b)=>(a.mula||'').localeCompare(b.mula||'')),dtg=T.filter(g=>akhir(g)>=h),lps=T.filter(g=>akhir(g)<h).reverse();
+ $('umum').innerHTML=U.length?`<ul class="umum">${U.map(umumLi).join('')}</ul>`:nota('Belum ada pengumuman.');
+ const bln={};dtg.forEach(g=>{const x=tkh(g.mula),k=x?BLN[x.getMonth()]+' '+x.getFullYear():'Tarikh belum ditetapkan';(bln[k]??=[]).push(g)});
+ $('takwim').innerHTML=(dtg.length?Object.entries(bln).map(([k,v])=>`<h3 class="bulan-t">${k}</h3><ul class="takwim">${v.map(takwimLi).join('')}</ul>`).join(''):nota('Belum ada tarikh akan datang.'))+(lps.length?`<details id="lepas"><summary>Tarikh yang telah berlalu (${lps.length})</summary><ul class="takwim">${lps.map(takwimLi).join('')}</ul></details>`:'');
+ $('terkini').hidden=!U.length&&!dtg.length;$('tUmum').hidden=!U.length;$('tTakwim').hidden=!dtg.length;
+ $('tUmum').lastElementChild.innerHTML=`<ul class="umum">${U.slice(0,3).map(umumLi).join('')}</ul><a class="semua" href="#pengumuman">Semua pengumuman</a>`;
+ $('tTakwim').lastElementChild.innerHTML=`<ul class="takwim" style="margin-bottom:0">${dtg.slice(0,4).map(takwimLi).join('')}</ul><a class="semua" href="#pengumuman">Takwim penuh</a>`};
+const lukisProjek=()=>{const q=$('qp').value.trim().toLowerCase(),th=[...new Set(K.projek.map(g=>g.tahun).filter(Boolean))].sort().reverse(),t=th.includes($('thn').value)?$('thn').value:'';
+ $('thn').innerHTML='<option value="">Semua tahun</option>'+th.map(x=>`<option ${x==t?'selected':''}>${esc(x)}</option>`).join('');$('tapisProjek').hidden=!K.projek.length;
+ const R=K.projek.filter(g=>(!t||g.tahun==t)&&[g.tajuk,g.pelajar,g.penyelia,g.ringkasan].join(' ').toLowerCase().includes(q)).sort((a,b)=>String(b.tahun).localeCompare(String(a.tahun)));
+ $('projek').innerHTML=!K.projek.length?nota('Projek tahun akhir belum dimuat naik.'):R.length?`<div class="projek">${R.map(g=>`<article>${g.gambar?`<img loading="lazy" src="${esc(g.gambar)}" alt="Projek ${esc(g.tajuk)}">`:''}<span class="soft">${esc(g.tahun)}</span><h3>${esc(g.tajuk)}</h3>${g.ringkasan?`<p>${esc(g.ringkasan)}</p>`:''}${g.pelajar?`<p class="soft">Pelajar: ${esc(g.pelajar)}</p>`:''}${g.penyelia?`<p class="soft">Penyelia: ${esc(g.penyelia)}</p>`:''}${pautLuar(g.pautan,'Buka laporan')}</article>`).join('')}</div>`:'<p>Tiada projek yang sepadan. Cuba kata kunci atau tahun lain.</p>'};
+$('qp').oninput=$('thn').onchange=lukisProjek;
+const lukisRakan=()=>{$('rakan').innerHTML=K.rakan.length?`<ul class="rakan">${K.rakan.map(g=>`<li>${g.gambar?`<img loading="lazy" src="${esc(g.gambar)}" alt="Logo ${esc(g.nama)}">`:''}<h3>${esc(g.nama)}</h3>${g.kerjasama?`<p>${esc(g.kerjasama)}</p>`:''}${pautLuar(g.pautan,'Laman web')}</li>`).join('')}</ul>`:nota('Senarai rakan industri belum dimasukkan.');
+ $('alumni').innerHTML=K.alumni.length?`<div class="alumni">${K.alumni.map(g=>`<article>${g.gambar?`<img loading="lazy" src="${esc(g.gambar)}" alt="${esc(g.nama)}">`:''}<div><h3>${esc(g.nama)}</h3><span class="soft">${[g.tahun&&'Graduan '+esc(g.tahun),esc(g.kerjaya)].filter(Boolean).join(', ')}</span>${g.kisah?`<p>${esc(g.kisah)}</p>`:''}</div></article>`).join('')}</div>`:'<p style="margin-top:20px">Kisah alumni belum dimasukkan.</p>'};
+
+// Galeri karusel
+const rel=$('rel'),butir=(id,i)=>[...$(id).children].forEach((b,j)=>j==i?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'));
+const titik=id=>$(id).innerHTML=K.galeri.length>1?K.galeri.map((g,i)=>`<button aria-label="Gambar ${i+1}: ${esc(g.tajuk)}"></button>`).join(''):'';
+let gi=0,main=!tenang,henti=false,nampak=false,jam=0;
+const mula=()=>{clearInterval(jam);if(main&&!henti&&nampak&&K.galeri.length>1)jam=setInterval(()=>pergi(gi+1),tempoh())};
+const pergi=i=>{const n=K.galeri.length;gi=(i+n)%n;rel.scrollTo({left:gi*rel.clientWidth,behavior:tenang?'auto':'smooth'});butir('titik',gi);mula()};
+const lukisGaleri=()=>{const n=K.galeri.length;gi=Math.min(gi,n-1);
+ rel.innerHTML=K.galeri.map((g,i)=>`<figure role="group" aria-label="Gambar ${i+1} daripada ${n}"><img src="${esc(sumber(g))}" alt="${esc(g.keterangan||g.tajuk)}" style="object-position:${esc(pos(g))}"><figcaption><b>${esc(g.tajuk)}</b>${esc(g.keterangan)}</figcaption></figure>`).join('');
+ titik('titik');butir('titik',gi);rel.scrollTo({left:gi*rel.clientWidth});mula()};
+$('gKiri').onclick=()=>pergi(gi-1);$('gKanan').onclick=()=>pergi(gi+1);
+$('gMain').textContent=main?'Jeda':'Main';$('gMain').onclick=()=>{main=!main;$('gMain').textContent=main?'Jeda':'Main';mula()};
+$('titik').onclick=e=>{const i=[...$('titik').children].indexOf(e.target.closest('button'));if(i>=0)pergi(i)};
+rel.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();pergi(gi+d)}};
+let tamat=0;rel.onscroll=()=>{clearTimeout(tamat);tamat=setTimeout(()=>{if(rel.clientWidth){gi=Math.min(K.galeri.length-1,Math.round(rel.scrollLeft/rel.clientWidth));butir('titik',gi);mula()}},140)};
+const tahan=v=>()=>{henti=v;mula()};
+rel.onpointerenter=rel.onfocus=rel.ontouchstart=tahan(true);rel.onpointerleave=rel.onblur=rel.ontouchend=tahan(false);
+const pantau=new IntersectionObserver(e=>{nampak=e[e.length-1].isIntersecting;mula()},{threshold:.3});pantau.observe(rel);
+const saiz=new ResizeObserver(()=>rel.scrollTo({left:gi*rel.clientWidth}));saiz.observe(rel);
+
+// Gambar utama yang saling berubah
+const W=$('wira');let hi=0,hm=!tenang,ht=0,L=[];
+const hp=i=>{const n=K.galeri.length;hi=(i+n)%n;L.forEach((m,j)=>{m.classList.toggle('on',j==hi);m.setAttribute('aria-hidden',j!=hi)});$('hTajuk').textContent=K.galeri[hi].tajuk;butir('hTitik',hi);
+ clearInterval(ht);if(hm&&n>1)ht=setInterval(()=>{if(!document.hidden&&W.offsetParent)hp(hi+1)},tempoh());$('hMain').textContent=hm?'Jeda':'Main';$('hMain').hidden=n<2};
+const lukisWira=()=>{W.querySelectorAll('.lapis').forEach(e=>e.remove());L=K.galeri.map(g=>{const m=new Image();m.src=sumber(g);m.alt=g.keterangan||g.tajuk;m.className='lapis';m.style.objectPosition=pos(g);return m});W.prepend(...L);titik('hTitik');hp(Math.min(hi,L.length-1))};
+$('hMain').onclick=()=>{hm=!hm;hp(hi)};
+$('hTitik').onclick=e=>{const i=[...$('hTitik').children].indexOf(e.target.closest('button'));if(i>=0)hp(i)};
+let sx=null;W.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});W.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>45)hp(hi+(d<0?1:-1))});
+const lukis=()=>{lukisTeks();lukisCarta();lukisEksa();lukisUmum();lukisProjek();lukisRakan();lukisGaleri();lukisWira()};
+lukis();
+
+// Carian seluruh portal
+const V=$$('main>section');
+$('cari').oninput=()=>{const q=$('cari').value.trim().toLowerCase(),d={};
+ if(q.length<2){$('hasil').innerHTML='';return}
+ const idx=V.filter(v=>!['v-carian','v-admin'].includes(v.id)).flatMap(v=>[...v.querySelectorAll('h2,h3,p,li,figcaption,.kotak,dl.fakta div')].map(e=>({h:v.id.slice(2),t:v.dataset.t,x:e.textContent.replace(/\s+/g,' ').trim()})));
+ idx.push({h:'hubungi',t:'Hubungi kami',x:[...$('hubungi').querySelectorAll('p')].map(e=>e.textContent).join(', ')});
+ idx.forEach(i=>{if((i.x+' '+i.t).toLowerCase().includes(q)&&(!d[i.h]||(!d[i.h].x.toLowerCase().includes(q)&&i.x.toLowerCase().includes(q))))d[i.h]=i});
+ const r=Object.values(d);$('hasil').innerHTML=r.length?r.map(i=>`<li><div><b><a href="#${i.h}">${esc(i.t)}</a></b>${esc(i.x.length>170?i.x.slice(0,170)+'…':i.x)}</div></li>`).join(''):'<li>Tiada hasil. Cuba kata kunci lain.</li>'};
+
+// Navigasi
+const alias={home:'utama',eksa:'eksa-osh',osh:'eksa-osh','profil-program':'profil',protal:'portal','portal-markah':'portal','portal-pensyarah':'portal',takwim:'pengumuman',alumni:'rakan'};
+let kini='utama';
+const bukaLagi=v=>{document.querySelector('.lagi').classList.toggle('buka',v);$('lagi').setAttribute('aria-expanded',v)};
+$('lagi').onclick=()=>bukaLagi($('lagi').getAttribute('aria-expanded')!='true');document.addEventListener('pointerdown',e=>{if(!e.target.closest('.lagi'))bukaLagi(false)});
+const tutup=()=>{bukaLagi(false);$('nav').classList.remove('buka');$('menu').setAttribute('aria-expanded','false')};
+const papar=()=>{let h=location.hash.slice(1);h=alias[h]||h||'utama';
+ const e=$('v-'+h)||$(h),v=e?.closest('main>section');
+ if(h=='kandungan')return;
+ if(v||!e){const s=v||$('v-utama');V.forEach(x=>x.classList.toggle('on',x==s));kini=s.id.slice(2);
+  document.title=(kini=='utama'?'':s.dataset.t+' | ')+'Portal Teknologi Automotif KVAS'}
+ $$('#nav a').forEach(a=>a.hash=='#'+(h=='galeri'?h:kini=='portal'?'portal-pelajar':kini)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ tutup();
+ if(e&&!e.id.startsWith('v-'))e.scrollIntoView();else scrollTo(0,0);
+ if(kini=='carian')$('cari').focus({preventScroll:true})};
+$('menu').onclick=()=>{bukaSaiz(false);$('menu').setAttribute('aria-expanded',$('nav').classList.toggle('buka'))};
+addEventListener('keydown',e=>{if(e.key!='Escape')return;if($('lagi').getAttribute('aria-expanded')=='true'){bukaLagi(false);$('lagi').focus();return}if($('nav').classList.contains('buka')){tutup();$('menu').focus()}else if(!$('panel').hidden)bukaPanel(false)});
+document.addEventListener('click',e=>{if(e.defaultPrevented)return;const a=e.target.closest('a[href^="#"]');if(a&&a.hash==location.hash&&a.hash!='#kandungan'){e.preventDefault();papar()}});
+addEventListener('hashchange',papar);
+
+// Mod gelap dan saiz tulisan, diingati dalam pelayar pengunjung
+const H=document.documentElement,ingat=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
+const skala=()=>parseFloat(H.style.getPropertyValue('--f'))||1;
+const temaLabel=()=>{const g=H.classList.contains('gelap');$('tema').title=g?'Mod cerah':'Mod gelap';$('tema').setAttribute('aria-label','Tukar kepada '+(g?'mod cerah':'mod gelap'))};
+$('tema').onclick=()=>{ingat('kvas-tema',H.classList.toggle('gelap')?'gelap':'cerah');temaLabel()};
+const butangSaiz=[...$('saiz').querySelectorAll('button')];
+const susun=()=>{H.classList.toggle('sempit',innerWidth<1240*Math.max(1,skala()));butangSaiz.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.f==skala()))};
+const bukaSaiz=v=>{$('saiz').hidden=!v;$('aa').setAttribute('aria-expanded',v)};
+$('aa').onclick=()=>{tutup();bukaSaiz($('saiz').hidden)};
+$('saiz').onclick=e=>{const b=e.target.closest('button');if(b){H.style.setProperty('--f',b.dataset.f);ingat('kvas-saiz',b.dataset.f);susun()}};
+document.addEventListener('pointerdown',e=>{if(!e.target.closest('.kanan'))bukaSaiz(false)});
+addEventListener('keydown',e=>{if(e.key=='Escape'&&!$('saiz').hidden){bukaSaiz(false);$('aa').focus()}});
+addEventListener('resize',susun);temaLabel();susun();
+
+/* ---------- Admin ----------
+   Log masuk ini hanya membuka alat edit dalam pelayar. Portal awam berubah
+   apabila fail baharu daripada butang "Simpan" dimuat naik ke hosting. */
+const sha=t=>{const b=new TextEncoder().encode(t),n=((b.length+8>>6)+1)*16,w=new Uint32Array(n),H=[],R=[];
+ for(let c=2;R.length<64;c++){let p=1;for(let d=2;d*d<=c;d++)if(c%d==0){p=0;break}if(p){if(H.length<8)H.push(Math.sqrt(c)*2**32|0);R.push(Math.cbrt(c)*2**32|0)}}
+ b.forEach((x,i)=>w[i>>2]|=x<<24-i%4*8);w[b.length>>2]|=128<<24-b.length%4*8;w[n-1]=b.length*8;
+ const o=(x,k)=>x>>>k|x<<32-k,s=new Int32Array(64);
+ for(let i=0;i<n;i+=16){let[a,c,d,e,f,g,h,k]=H;
+  for(let j=0;j<64;j++){if(j<16)s[j]=w[i+j];else{const x=s[j-15],y=s[j-2];s[j]=s[j-16]+(o(x,7)^o(x,18)^x>>>3)+s[j-7]+(o(y,17)^o(y,19)^y>>>10)|0}
+   const t1=k+(o(f,6)^o(f,11)^o(f,25))+(f&g^~f&h)+R[j]+s[j]|0,t2=(o(a,2)^o(a,13)^o(a,22))+(a&c^a&d^c&d)|0;k=h;h=g;g=f;f=e+t1|0;e=d;d=c;c=a;a=t1+t2|0}
+  [a,c,d,e,f,g,h,k].forEach((x,j)=>H[j]=H[j]+x|0)}
+ return H.map(x=>(x>>>0).toString(16).padStart(8,'0')).join('')};
+const cincang=p=>{const g='kvas-automotif';let h=sha(g+p);for(let i=0;i<20000;i++)h=sha(g+h);return h};
+
+let edit=false,kotor=false,sejarah=[],tab='galeri',jm=0,salah=0,tunggu=0;
+const mesej=(t,ms=5000)=>{$('mesej').textContent=t;$('mesej').hidden=false;clearTimeout(jm);jm=setTimeout(()=>$('mesej').hidden=true,ms)};
+// Draf disimpan dalam pelayar ini sahaja
+const db=()=>new Promise((y,n)=>{const r=indexedDB.open('portal-kvas',1);r.onupgradeneeded=()=>r.result.createObjectStore('d');r.onsuccess=()=>y(r.result);r.onerror=()=>n(r.error)});
+const draf=async v=>{try{const d=await db(),t=d.transaction('d',v===undefined?'readonly':'readwrite').objectStore('d'),r=v===undefined?t.get('draf'):v?t.put(v,'draf'):t.delete('draf');return await new Promise((y,n)=>{r.onsuccess=()=>y(r.result);r.onerror=()=>n(r.error)})}catch{return null}};
+const bar=()=>{$('aUndo').disabled=!sejarah.length;$('aSimpan').textContent=kotor?'Simpan *':'Simpan'};
+const rekod=()=>{sejarah.push(klon(K));if(sejarah.length>40)sejarah.shift()};
+const selepas=()=>{kotor=true;bar();draf({K,kotor})};
+const ubah=(f,semula)=>{rekod();f();selepas();lukis();if(semula)isiPanel()};
+
+const setEdit=v=>{edit=v;document.documentElement.classList.toggle('edit',v);$('aEdit').setAttribute('aria-pressed',v);
+ $$('[data-e]').forEach(e=>{if(v){e.contentEditable='plaintext-only';if(e.contentEditable!='plaintext-only')e.contentEditable='true';e.spellcheck=false}else e.removeAttribute('contenteditable')})};
+let token='';const sudahNaik=new Map(); // gambar yang sudah dihantar: data -> laluan
+const hantar=async o=>{let j;try{const r=await fetch(PELAYAN,{method:'POST',body:JSON.stringify({...o,token}),signal:AbortSignal.timeout(90000)});j=await r.json()}catch{throw new Error('Pelayan admin tidak dapat dihubungi. Semak internet dan alamat dalam tetapan.js.')}
+ if(!j.ok)throw Object.assign(new Error(j.mesej),{kod:j.kod});return j};
+const simpanJauh=async()=>{const b=$('aSimpan');b.disabled=true;$('aUndo').disabled=true;const asal=K,k=klon(K),baru=[],senarai=[];
+ const cari=o=>{for(const x in o){const v=o[x];if(typeof v=='string'&&v.startsWith('data:image/'))senarai.push([o,x,v]);else if(v&&typeof v=='object')cari(v)}};cari(k);
+ try{const unik=[...new Set(senarai.map(x=>x[2]))];let n=0;
+  for(const v of unik){n++;if(!sudahNaik.has(v)){mesej(`Menghantar gambar ${n} daripada ${unik.length}…`,99000);sudahNaik.set(v,await hantar({aksi:'gambar',data:v}))}baru.push(sudahNaik.get(v))}
+  senarai.forEach(([o,x,v])=>o[x]=sudahNaik.get(v).laluan);mesej('Menyimpan ke GitHub…',99000);
+  const j=await hantar({aksi:'simpan',kandungan:k,asas:TERBIT.versi,gambar:baru.map(({sha,laluan})=>({sha,laluan}))});
+  const berubah=K!==asal||JSON.stringify(K)!==JSON.stringify(asal);sejarah.forEach(h=>h.versi=j.versi);K.versi=j.versi;TERBIT=klon(K);kotor=berubah;draf(kotor?{K,kotor}:null);mesej('Disimpan. Pengunjung akan nampak perubahan dalam beberapa minit.',9000)
+ }catch(x){mesej(x.message+(x.kod=='sesi'?' Draf anda selamat dalam pelayar ini.':''),12000);if(x.kod=='sesi'){draf({K,kotor:true});keluar(true);location.hash='admin'}}
+ b.disabled=false;bar()};
+const masuk=async()=>{const d=await draf();if(JAUH?d?.kotor&&d.K.versi==TERBIT.versi:d?.K?.versi>=TERBIT.versi){K={...klon(TERBIT),...kemas(d.K)};kotor=!!d.kotor}
+ admin=true;document.documentElement.classList.add('admin');$('alat').hidden=false;lukis();setEdit(true);bar();const usang=JAUH&&d?.kotor&&!kotor;
+ location.hash='utama';mesej(usang?'Draf lama tidak dipulihkan kerana kandungan portal telah dikemas kini selepas itu.':kotor?'Draf terakhir dipulihkan. Tekan Simpan apabila siap.':'Mod admin aktif. Tekan mana-mana teks atau gambar bergaris putus-putus untuk mengubahnya.',7000)};
+const keluar=senyap=>{if(token){if(senyap!==true)hantar({aksi:'keluar'}).catch(()=>{});token=''}admin=false;setEdit(false);document.documentElement.classList.remove('admin');$('alat').hidden=true;bukaPanel(false);K=klon(TERBIT);sejarah=[];lukis();
+ if(senyap!==true)mesej(kotor?'Anda telah keluar. Draf kekal dalam pelayar ini dan dipulihkan apabila anda log masuk semula.':'Anda telah keluar.',7000);kotor=false};
+$('lihatKunci').onchange=e=>$('kunci').type=e.target.checked?'text':'password';
+$('borangMasuk').onsubmit=e=>{e.preventDefault();const s=Math.ceil((tunggu-Date.now())/1000);
+ if(s>0){$('ralatMasuk').textContent=`Terlalu banyak cubaan. Cuba lagi dalam ${s} saat.`;return}
+ if(JAUH&&!PELAYAN){$('ralatMasuk').textContent='Pelayan admin belum disambungkan. Isi alamat Apps Script dalam tetapan.js.';return}
+ $('ralatMasuk').textContent='Menyemak…';
+ if(JAUH){const b=e.target.querySelector('.btn');b.disabled=true;hantar({aksi:'masuk',kata:$('kunci').value}).then(async j=>{token=j.token;TERBIT={...TERBIT,...kemas(j.kandungan)};K=klon(TERBIT);$('kunci').value='';$('ralatMasuk').textContent='';if(!admin)await masuk()}).catch(x=>$('ralatMasuk').textContent=x.message).finally(()=>b.disabled=false);return}
+setTimeout(async()=>{
+  if(cincang($('kunci').value)==TERBIT.kunci){salah=0;$('kunci').value='';$('ralatMasuk').textContent='';if(!admin)await masuk()}
+  else{if(++salah>=5){salah=0;tunggu=Date.now()+30000}$('ralatMasuk').textContent='Kata laluan salah.';$('kunci').select()}},30)};
+
+// Edit teks terus pada halaman
+let mulaTeks=null;
+document.addEventListener('focusin',e=>{if(edit&&e.target.dataset?.e){mulaTeks=e.target.textContent}});
+document.addEventListener('focusout',e=>{const el=e.target,k=el.dataset?.e;if(!edit||!k||mulaTeks===null)return;
+ const t=el.textContent.replace(/\s+/g,' ').trim();if(t===mulaTeks.replace(/\s+/g,' ').trim()){el.textContent=mulaTeks;mulaTeks=null;return}mulaTeks=null;
+ rekod();if(t&&t!==TEKS[k].trim())K.teks[k]=t;else delete K.teks[k];selepas();lukisTeks()});
+document.addEventListener('keydown',e=>{if(edit&&e.target.dataset?.e){if(e.key=='Enter'){e.preventDefault();e.target.blur()}else if(e.key=='Escape'){e.target.textContent=mulaTeks;e.target.blur()}}});
+document.addEventListener('paste',e=>{if(edit&&e.target.closest?.('[data-e]')){e.preventDefault();document.execCommand('insertText',false,e.clipboardData.getData('text/plain').replace(/\s+/g,' '))}});
+document.addEventListener('click',e=>{if(!edit)return;const m=e.target.closest('[data-i]');
+ if(m){e.preventDefault();e.stopPropagation();tukarImej(m.dataset.i);return}
+ if(e.target.closest('main [data-e],footer [data-e]')){e.preventDefault();e.stopPropagation()}},true);
+
+// Gambar: dikecilkan dahulu supaya fail kekal ringan
+let terima=null,had=1600;
+const pilihFail=(f,o={})=>{terima=f;had=o.had||1600;$('fail').multiple=!!o.banyak;$('fail').value='';$('fail').click()};
+const kecilkan=(f,had)=>new Promise((siap,gagal)=>{const u=URL.createObjectURL(f),m=new Image();
+ m.onload=()=>{const png=f.type=='image/png'&&m.width<=1000,sk=Math.min(1,had/Math.max(m.width,m.height)),c=document.createElement('canvas');c.width=Math.round(m.width*sk);c.height=Math.round(m.height*sk);
+  const x=c.getContext('2d');if(!png){x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height)}x.drawImage(m,0,0,c.width,c.height);URL.revokeObjectURL(u);siap(c.toDataURL(png?'image/png':'image/jpeg',had>2000?.9:.82))};
+ m.onerror=()=>{URL.revokeObjectURL(u);gagal()};m.src=u});
+$('fail').onchange=async()=>{const fs=[...$('fail').files],f=terima,h=had,jadi=[];let gagal=0;if(!fs.length)return;
+ if(fs.length>1)mesej('Memproses '+fs.length+' gambar…',60000);
+ for(const x of fs)try{jadi.push(await kecilkan(x,h))}catch{gagal++}
+ if(jadi.length)f?.(jadi[0],jadi);if(gagal)mesej(gagal+' fail tidak dapat dibuka. Gunakan JPG, PNG atau WebP. Jika fail PDF, simpan sebagai gambar dahulu.',9000)};
+const tukarImej=k=>pilihFail(d=>{ubah(()=>K.imej[k]={src:d,alt:(K.imej[k]||IMEJ[k]).alt},true);mesej('Gambar ditukar. Semak keterangannya dalam Panel, tab Gambar.')});
+
+const muatCarta=()=>pilihFail((d,semua)=>{ubah(()=>K.cartaSenarai.push(...semua.map(g=>({gambar:g,tajuk:'',keterangan:''}))),true);tab='carta';bukaPanel(true);$('isi').scrollTop=$('isi').scrollHeight;mesej(semua.length+' gambar carta ditambah. Tulis tajuk jika perlu, kemudian tekan Simpan.')},{had:2600,banyak:true});
+const muatEksa=()=>pilihFail((d,semua)=>{ubah(()=>K.eksa.unshift(...semua.map(g=>({gambar:g,tajuk:'',keterangan:''}))),true);tab='eksa';bukaPanel(true);mesej(semua.length+' gambar ditambah. Tulis tajuk dan keterangan jika perlu.')},{had:1300,banyak:true});
+$('muatCarta').onclick=muatCarta;$('muatEksa').onclick=muatEksa;
+
+// Panel
+const TAB={galeri:'Galeri',pengumuman:'Pengumuman',takwim:'Takwim',projek:'Arkib projek tahun akhir',rakan:'Rakan industri',alumni:'Alumni',carta:'Carta',eksa:'EKSA/OSH',gambar:'Gambar',tetapan:'Tetapan'};
+const NAMAI={logo:'Logo','kad-akademik':'Kad Arkib projek','kad-inovasi':'Kad Inovasi','kad-pencapaian':'Kad Industri dan alumni','inovasi-projek':'Inovasi: projek','inovasi-hadiah':'Inovasi: pencapaian'};
+const medan=(id,l,v,x='')=>`<label for="${id}">${l}<input id="${id}" value="${esc(v)}" ${x}></label>`;
+const kawalan=(s,i,n)=>`<div class="row"><button data-a="naik" data-s="${s}" data-n="${i}" ${i?'':'disabled'}>Naik</button><button data-a="turun" data-s="${s}" data-n="${i}" ${i<n-1?'':'disabled'}>Turun</button><button class="buang" data-a="buang" data-s="${s}" data-n="${i}">Buang</button></div>`;
+const d=(s,i,f)=>`data-s="${s}" data-n="${i}" data-f="${f}"`;
+// Senarai ringkas: [medan, label, jenis]
+const SENARAI={
+ pengumuman:{t:'Tambah pengumuman',n:'Pengumuman',p:'Pengumuman terbaru dipaparkan dahulu, dan tiga yang terkini muncul di halaman Utama.',b:()=>({tajuk:'Tajuk pengumuman',tarikh:kiniISO(),butiran:'',pautan:'',gambar:''}),m:[['gambar','Gambar atau poster','img'],['tajuk','Tajuk'],['tarikh','Tarikh','date'],['butiran','Butiran','area'],['pautan','Pautan, jika ada','url']]},
+ takwim:{t:'Tambah tarikh',n:'Tarikh',p:'Disusun mengikut tarikh secara automatik. Tarikh yang berlalu dipindahkan ke bahagian bawah.',b:()=>({tajuk:'Nama aktiviti',mula:kiniISO(),tamat:'',tempat:'',gambar:''}),m:[['gambar','Gambar atau poster','img'],['tajuk','Aktiviti'],['mula','Tarikh mula','date'],['tamat','Tarikh tamat, jika lebih sehari','date'],['tempat','Tempat']]},
+ projek:{t:'Tambah projek',n:'Projek',p:'Laporan boleh disimpan di Google Drive dan dipautkan di sini.',b:()=>({tajuk:'Tajuk projek',tahun:String(new Date().getFullYear()),ringkasan:'',pelajar:'',penyelia:'',pautan:'',gambar:''}),m:[['gambar','Gambar projek','img'],['tajuk','Tajuk'],['tahun','Tahun','number'],['ringkasan','Ringkasan','area'],['pelajar','Pelajar'],['penyelia','Penyelia'],['pautan','Pautan laporan','url']]},
+ rakan:{t:'Tambah rakan industri',n:'Rakan',p:'Masukkan syarikat yang telah bersetuju disenaraikan.',b:()=>({nama:'Nama syarikat',kerjasama:'',pautan:'',gambar:''}),m:[['gambar','Logo','img'],['nama','Nama syarikat'],['kerjasama','Bentuk kerjasama'],['pautan','Laman web','url']]},
+ alumni:{t:'Tambah alumni',n:'Alumni',p:'Dapatkan persetujuan alumni sebelum memaparkan nama, gambar dan kisahnya.',b:()=>({nama:'Nama alumni',tahun:'',kerjaya:'',kisah:'',gambar:''}),m:[['gambar','Gambar','img'],['nama','Nama'],['tahun','Tahun tamat','number'],['kerjaya','Pekerjaan dan majikan'],['kisah','Kisah ringkas','area']]}};
+const medanS=(s,i,g,[f,l,j])=>{const id=`${s}-${f}-${i}`;return j=='img'?`${g[f]?`<img class="penuh" src="${esc(g[f])}" alt="">`:''}<div class="row" style="margin-bottom:14px"><button data-a="gambarS" data-s="${s}" data-n="${i}">${g[f]?'Tukar':'Tambah'} ${l.toLowerCase()}</button>${g[f]?`<button data-a="buangGambarS" data-s="${s}" data-n="${i}">Buang gambar</button>`:''}</div>`:j=='area'?`<label for="${id}">${l}<textarea id="${id}" ${d(s,i,f)}>${esc(g[f])}</textarea></label>`:medan(id,l,g[f],(j?`type="${j}" `:'')+d(s,i,f))};
+const senarai=s=>{const c=SENARAI[s];return`<p>${c.p}</p><p><button class="isi" data-a="tambahS" data-s="${s}">${c.t}</button></p>`+K[s].map((g,i)=>`<fieldset><legend>${c.n} ${i+1}</legend>${c.m.map(m=>medanS(s,i,g,m)).join('')}${kawalan(s,i,K[s].length)}</fieldset>`).join('')};
+const tambahS=s=>{tab=s;ubah(()=>K[s].unshift(SENARAI[s].b()));bukaPanel(true);$('isi').scrollTop=0;const e=$('isi').querySelector('input[data-f=tajuk],input[data-f=nama]');e.focus();e.select()};
+$$('[data-tambah]').forEach(b=>b.onclick=()=>tambahS(b.dataset.tambah));
+const ISI={
+ ...Object.fromEntries(Object.keys(SENARAI).map(s=>[s,()=>senarai(s)])),
+ galeri:()=>`<p>Senarai ini dipaparkan pada gambar utama di atas dan pada galeri.</p><p><button class="isi" data-a="tambahGambar">Tambah gambar</button></p>`+K.galeri.map((g,i)=>`<fieldset><legend>Gambar ${i+1}</legend><img src="${esc(sumber(g))}" alt="" style="object-position:${esc(pos(g))}"><p><button data-a="tukarGaleri" data-n="${i}">Tukar gambar</button></p>${medan('gt'+i,'Tajuk',g.tajuk,d('galeri',i,'tajuk'))}${medan('gk'+i,'Keterangan',g.keterangan,d('galeri',i,'keterangan'))}${medan('gx'+i,'Fokus kiri ke kanan',parseInt(g.fokus||50),'type="range" min="0" max="100" '+d('galeri',i,'fokus'))}${medan('gy'+i,'Fokus atas ke bawah',parseInt(g.fokusY||38),'type="range" min="0" max="100" '+d('galeri',i,'fokusY'))}${kawalan('galeri',i,K.galeri.length)}</fieldset>`).join(''),
+ carta:()=>`<p>Anda boleh memasukkan beberapa carta (JPG atau PNG) serentak. Jika carta dalam PDF atau PowerPoint, simpan sebagai gambar dahulu.</p><p><button class="isi" data-a="muatCarta">Tambah gambar carta</button></p>`+K.cartaSenarai.map((g,i)=>`<fieldset><legend>Carta ${i+1}</legend><img class="penuh" src="${esc(g.gambar)}" alt=""><p><button data-a="tukarCarta" data-n="${i}">Tukar gambar</button></p>${medan('cj'+i,'Tajuk',g.tajuk,d('cartaSenarai',i,'tajuk'))}${medan('ck'+i,'Keterangan',g.keterangan,d('cartaSenarai',i,'keterangan'))}${kawalan('cartaSenarai',i,K.cartaSenarai.length)}</fieldset>`).join(''),
+ eksa:()=>`<p>Gambar aktiviti dalam halaman EKSA/OSH. Anda boleh memilih beberapa gambar serentak.</p><p><button class="isi" data-a="muatEksa">Tambah gambar aktiviti</button></p>`+K.eksa.map((g,i)=>`<fieldset><legend>Gambar ${i+1}</legend><img src="${esc(g.gambar)}" alt=""><p><button data-a="tukarEksa" data-n="${i}">Tukar gambar</button></p>${medan('et'+i,'Tajuk',g.tajuk,d('eksa',i,'tajuk'))}${medan('ek'+i,'Keterangan',g.keterangan,d('eksa',i,'keterangan'))}${kawalan('eksa',i,K.eksa.length)}</fieldset>`).join(''),
+ gambar:()=>`<p>Gambar lain dalam portal. Gambar utama di atas diurus dalam tab Galeri.</p>`+Object.keys(IMEJ).map(k=>{const m=K.imej[k]||IMEJ[k];return`<fieldset><legend>${esc(NAMAI[k]||k)}</legend><img class="${k=='logo'?'penuh':''}" src="${esc(m.src)}" alt="">${medan('ia-'+k,'Keterangan gambar',m.alt,`data-f="alt" data-k="${k}"`)}<div class="row"><button data-a="tukarImej" data-k="${k}">Tukar gambar</button><button data-a="asalImej" data-k="${k}" ${K.imej[k]?'':'disabled'}>Guna yang asal</button></div></fieldset>`}).join(''),
+ tetapan:()=>`<fieldset><legend>Gambar bergerak</legend>${medan('gs','Tempoh setiap gambar (saat)',K.galeriSaat,'type="number" min="2" max="60" data-f="saat"')}</fieldset><fieldset><legend>Kata laluan admin</legend>${JAUH?medan('k0','Kata laluan semasa','','type="password" autocomplete="current-password"'):''}${medan('k1','Kata laluan baharu','','type="password" autocomplete="new-password"')}${medan('k2','Ulang kata laluan baharu','','type="password" autocomplete="new-password"')}<button data-a="kunci">Tukar kata laluan</button></fieldset>${JAUH?'<fieldset><legend>Fail portal lama</legend><p>Masukkan kandungan daripada fail .html yang pernah anda simpan. Kandungan semasa akan diganti.</p><button data-a="import">Pilih fail portal lama</button></fieldset>':''}<fieldset><legend>Draf</legend><p>Buang semua perubahan yang belum dimuat naik dan kembali kepada portal semasa.</p><button class="buang" data-a="set">Buang draf</button></fieldset>`};
+const isiPanel=()=>{if($('panel').hidden)return;$('tab').innerHTML=`<label for="tabPilih">Bahagian<select id="tabPilih">${Object.entries(TAB).map(([k,v])=>`<option value="${k}" ${k==tab?'selected':''}>${v}</option>`).join('')}</select></label>`;const y=$('isi').scrollTop;$('isi').innerHTML=ISI[tab]();$('isi').scrollTop=y};
+const bukaPanel=v=>{$('panel').hidden=!v;$('aPanel').setAttribute('aria-expanded',v);if(v){isiPanel();$('pTutup').focus()}else if(admin)$('aPanel').focus()};
+$('aPanel').onclick=()=>bukaPanel($('panel').hidden);$('pTutup').onclick=()=>bukaPanel(false);
+$('tab').onchange=e=>{tab=e.target.value;isiPanel();$('isi').scrollTop=0};
+$('isi').onchange=e=>{const{s,n,f,k}=e.target.dataset;let v=e.target.value.trim();if(!f)return;
+ if(f=='pautan'&&v&&!web(v)){mesej('Pautan mesti bermula dengan https://');return}
+ ubah(()=>{if(s)K[s][n][f]=f.startsWith('fokus')?v+'%':v;else if(f=='alt')K.imej[k]={...(K.imej[k]||IMEJ[k]),alt:v};else if(f=='saat')K.galeriSaat=Math.min(60,Math.max(2,+v||5))});
+ if(f.startsWith('fokus')){e.target.closest('fieldset').querySelector('img').style.objectPosition=pos(K.galeri[n]);hp(+n)}};
+const buangLagi={};
+$('isi').onclick=e=>{const b=e.target.closest('button');if(!b)return;const{a,s,k}=b.dataset,n=+b.dataset.n;
+ const sah=t=>{if(b.dataset.sah)return true;b.dataset.sah=1;b.textContent=t;setTimeout(()=>{if(b.isConnected){delete b.dataset.sah;b.textContent=t=='Pasti buang?'?(a=='set'?'Buang draf':'Buang'):t}},4000);return false};
+ const alih=j=>ubah(()=>[K[s][n],K[s][j]]=[K[s][j],K[s][n]],true);
+ ({naik:()=>alih(n-1),turun:()=>alih(n+1),
+  buang:()=>{if(K[s].length==1&&s=='galeri')return mesej('Sekurang-kurangnya satu item diperlukan.');if(sah('Pasti buang?'))ubah(()=>K[s].splice(n,1),true)},
+  tambahGambar:()=>pilihFail(x=>{ubah(()=>K.galeri.unshift({gambar:x,tajuk:'Tajuk gambar',keterangan:'',fokus:'50%',fokusY:'40%'}),true);hp(0);$('gt0')?.select();mesej('Gambar ditambah. Tulis tajuk dan keterangannya.')}),
+  tukarGaleri:()=>pilihFail(x=>{ubah(()=>K.galeri[n].gambar=x,true);hp(n)}),
+  import:()=>{const f=document.createElement('input');f.type='file';f.accept='.html,text/html';f.onchange=async()=>{try{const t=await f.files[0].text(),m=/<script id="data-portal">[\s\S]*?const KANDUNGAN = (\{[\s\S]*?\});\n<\/script>/.exec(t),o=JSON.parse(m[1]);if(!Array.isArray(o.galeri)||!o.galeri.length)throw 0;
+   kemas(o);delete o.kunci;delete o.versi;ubah(()=>K={...klon(TERBIT),...o,versi:K.versi},true);mesej('Kandungan lama dimasukkan. Semak portal, kemudian tekan Simpan.',9000)}catch{mesej('Fail ini tiada kandungan admin. Buka fail lama, log masuk, tekan Simpan, dan pilih fail yang dimuat turun.',12000)}};f.click()},
+  tambahS:()=>tambahS(s),gambarS:()=>pilihFail(x=>ubah(()=>K[s][n].gambar=x,true),{had:['rakan','alumni'].includes(s)?700:1300}),buangGambarS:()=>ubah(()=>K[s][n].gambar='',true),
+  muatCarta,muatEksa,tukarCarta:()=>pilihFail(x=>ubah(()=>K.cartaSenarai[n].gambar=x,true),{had:2600}),
+  tukarEksa:()=>pilihFail(x=>ubah(()=>K.eksa[n].gambar=x,true),{had:1300}),
+  tukarImej:()=>tukarImej(k),asalImej:()=>ubah(()=>delete K.imej[k],true),
+  kunci:()=>{const p=$('k1').value;if(p.length<8)return mesej('Gunakan sekurang-kurangnya 8 aksara.');if(p!==$('k2').value)return mesej('Kedua-dua kata laluan tidak sama.');if(JAUH){mesej('Menukar kata laluan…',60000);return hantar({aksi:'tukar',lama:$('k0').value,baru:p}).then(()=>{isiPanel();mesej('Kata laluan telah ditukar.')}).catch(x=>mesej(x.message,9000))}ubah(()=>K.kunci=cincang(p),true);mesej('Kata laluan baharu berkuat kuasa selepas anda tekan Simpan dan memuat naik fail.',8000)},
+  set:()=>{if(sah('Pasti buang?')){K=klon(TERBIT);sejarah=[];kotor=false;draf(null);bar();lukis();isiPanel();mesej('Draf dibuang.')}}})[a]?.()};
+$('aEdit').onclick=()=>setEdit(!edit);
+$('aUndo').onclick=()=>{const k=sejarah.pop();if(k){K=k;selepas();lukis();isiPanel()}};
+$('aKeluar').onclick=()=>keluar();
+const fail=()=>{const j=JSON.stringify({...K,versi:Date.now()},null,2).replace(/</g,'\\u003c').replace(/\u2028/g,'\\u2028').replace(/\u2029/g,'\\u2029');K.versi=JSON.parse(j).versi;
+ return SUMBER.replace(/(<script id="data-portal">)[\s\S]*?(<\/script>)/,(m,a,b)=>a+'\n/* Kandungan portal. Kemas kini melalui log masuk admin. */\nconst KANDUNGAN = '+j+';\n'+b)};
+$('aSimpan').onclick=()=>{document.activeElement?.blur();if(JAUH)return simpanJauh();
+ const bl=new Blob([fail()],{type:'text/html'}),u=URL.createObjectURL(bl),a=document.createElement('a');a.href=u;a.download='portal-automotif-kvas.html';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),60000);
+ kotor=false;bar();draf({K,kotor});mesej('Fail portal baharu dimuat turun ('+(bl.size/1048576).toFixed(1)+' MB). Gantikan fail lama di hosting supaya semua pengunjung nampak perubahan.',10000)};
+addEventListener('beforeunload',e=>{if(admin&&kotor)e.preventDefault()});
+papar();
+})();
+</script>
+</body></html>
