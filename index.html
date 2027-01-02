@@ -109,7 +109,7 @@ html:not(.sempit) #lagiIsi{display:none;position:absolute;right:0;top:calc(100% 
 </style>
 <div class="band gal" id="galeri" role="region" aria-roledescription="karusel" aria-label="Galeri gambar"><div class="in"><div class="galatas"><h2 data-e="utama-18">Galeri</h2><div class="kawal"><button id="gMain">Jeda</button><button id="gKiri" aria-label="Gambar sebelumnya">←</button><button id="gKanan" aria-label="Gambar seterusnya">→</button></div></div>
 <div id="rel" tabindex="0" aria-label="Gambar galeri, guna anak panah kiri dan kanan"></div><div id="titik"></div></div></div>
-<div class="pintu"><a href="#portal-pelajar"><h2 data-e="utama-pp1">Portal pelajar</h2><p data-e="utama-pp2">Semak dan sahkan markah anda.</p></a><a href="#hubungi"><h2 data-e="utama-21">Hubungi kami</h2><p data-e="utama-22">Telefon 04-733 3363</p></a></div>
+<div class="pintu"><a href="#portal-pelajar"><h2 data-e="utama-pp1">Portal pelajar</h2><p data-e="utama-pp2">Semak markah dan kehadiran anda.</p></a><a href="#hubungi"><h2 data-e="utama-21">Hubungi kami</h2><p data-e="utama-22">Telefon 04-733 3363</p></a></div>
 </section>
 
 <section id="v-profil" data-t="Profil program">
@@ -180,10 +180,14 @@ dl.fakta{margin:0}dl.fakta div{display:grid;grid-template-columns:minmax(0,7em) 
 
 
 <section id="v-portal" data-t="Portal pelajar">
-<style>.jalurpp{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 20px;padding:14px max(5vw,16px);background:var(--biru);color:#fff}.jalurpp h1{font-size:clamp(1.5rem,3vw*var(--f),2.125rem)}.jalurpp .btn{min-height:44px;padding:8px 18px}
-#bingkaiPP{display:block;width:100%;height:max(620px,calc(100dvh - 145px));border:0;background:var(--kertas)}</style>
-<div class="jalurpp"><h1 data-e="pp-1">Portal pelajar</h1><a class="btn alt" id="ppPenuh" target="_blank" rel="noopener">Buka skrin penuh</a></div>
-<iframe id="bingkaiPP" title="Sistem Markah Teknologi Automotif KVAS" allow="clipboard-write; fullscreen"></iframe>
+<style>.pilihan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.5vw,32px)}.pilihan a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 24px;align-items:center;min-height:210px;padding:clamp(22px,3.5vw,44px);border-radius:8px;background:var(--biru);color:#fff;text-decoration:none}.pilihan a+a{background:var(--merah)}.pilihan a:hover h2{text-decoration:underline}.pilihan a:focus-visible{outline-color:var(--ink)}.pilihan svg{width:clamp(52px,7vw,84px);height:auto;fill:none;stroke:#fff;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.pilihan p{margin:8px 0 0}
+.jalurpp{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 16px;padding:12px max(5vw,16px);background:var(--biru);color:#fff}.jalurpp nav{display:flex;flex-wrap:wrap;gap:6px}.jalurpp nav a{display:flex;align-items:center;min-height:44px;padding:0 16px;border-radius:4px;color:#fff;font-weight:600;text-decoration:none}.jalurpp nav a:hover{text-decoration:underline}.jalurpp nav a[aria-current]{background:#fff;color:#062f96}.jalurpp .btn{min-height:44px;padding:8px 16px}
+.bingkaiPP{display:block;width:100%;height:max(620px,calc(100dvh - 142px));border:0;background:var(--kertas)}.bingkaiPP[hidden],#ppPilih[hidden],#ppBuka[hidden]{display:none}
+@media(max-width:640px){.pilihan{grid-template-columns:minmax(0,1fr)}.pilihan a{min-height:150px;gap:6px 18px}.jalurpp nav a{padding:0 11px}}</style>
+<div id="ppPilih"><div class="band biru kepala"><div class="in"><h1 data-e="pp-1">Portal pelajar</h1><p data-e="pp-2">Pilih maklumat yang anda mahu semak</p></div></div>
+<div class="band"><div class="in pilihan"><a href="#semak-markah"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 16v-3M12 16V8M16 16v-5"/></svg><div><h2 data-e="pp-m1">Semak markah</h2><p data-e="pp-m2">Lihat dan sahkan markah setiap kursus.</p></div></a><a href="#semak-kehadiran"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 2.5v4M16 2.5v4M8.500 15.500l2.500 2.500 4.500-5"/></svg><div><h2 data-e="pp-h1">Semak kehadiran</h2><p data-e="pp-h2">Lihat rekod kehadiran kelas anda.</p></div></a></div></div></div>
+<div id="ppBuka" hidden><div class="jalurpp"><nav aria-label="Portal pelajar"><a href="#portal-pelajar">Kembali</a><a href="#semak-markah">Markah</a><a href="#semak-kehadiran">Kehadiran</a></nav><a class="btn alt" id="ppPenuh" target="_blank" rel="noopener">Buka skrin penuh</a></div>
+<iframe class="bingkaiPP" id="bMarkah" title="Semak markah" allow="clipboard-write; fullscreen" hidden></iframe><iframe class="bingkaiPP" id="bHadir" title="Semak kehadiran" allow="camera; clipboard-write; fullscreen" hidden></iframe></div>
 </section>
 
 <section id="v-pengumuman" data-t="Pengumuman dan takwim">
@@ -285,8 +289,9 @@ const KANDUNGAN = {
   profilRuang: [],
   eksa: [],
 
-  // Sistem yang dipaparkan apabila Portal pelajar dibuka
+  // Dua sistem dalam Portal pelajar
   portalPelajar: "https://jalilcjkvas-rgb.github.io/SISTEMPEMARKAHANAUTO/",
+  portalKehadiran: "https://jalilcjkvas-rgb.github.io/Kehadiran/",
 
   // Senarai berikut diurus melalui log masuk admin
   pengumuman: [],
@@ -401,11 +406,14 @@ $('cari').oninput=()=>{const q=$('cari').value.trim().toLowerCase(),d={};
  const r=Object.values(d);$('hasil').innerHTML=r.length?r.map(i=>`<li><div><b><a href="#${i.h}">${esc(i.t)}</a></b>${esc(i.x.length>170?i.x.slice(0,170)+'…':i.x)}</div></li>`).join(''):'<li>Tiada hasil. Cuba kata kunci lain.</li>'};
 
 // Portal pelajar: dimuatkan hanya apabila halamannya dibuka
-let dimuatPP='';
-const lukisPP=()=>{const u=web(K.portalPelajar);$('ppPenuh').hidden=!u;if(u)$('ppPenuh').href=K.portalPelajar;if(kini=='portal'&&u&&dimuatPP!=K.portalPelajar)$('bingkaiPP').src=dimuatPP=K.portalPelajar};
+const PP={'semak-markah':['bMarkah','portalPelajar','Semak markah'],'semak-kehadiran':['bHadir','portalKehadiran','Semak kehadiran']},dimuatPP={};
+const lukisPP=()=>{const h=location.hash.slice(1),p=PP[h];$('ppPilih').hidden=!!p;$('ppBuka').hidden=!p;if(!p)return;
+ const[b,k,t]=p,u=web(K[k])?K[k]:'';$('ppPenuh').hidden=!u;$('ppPenuh').href=u;for(const x of['bMarkah','bHadir'])$(x).hidden=x!=b;
+ $$('.jalurpp nav a').forEach(a=>a.hash=='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(u&&dimuatPP[b]!=u)$(b).src=dimuatPP[b]=u;document.title=t+' | Portal Teknologi Automotif KVAS'};
 
 // Navigasi
-const alias={home:'utama','portal-pelajar':'portal',eksa:'eksa-osh',osh:'eksa-osh','profil-program':'profil',protal:'portal','portal-markah':'portal','portal-pensyarah':'portal',takwim:'pengumuman',alumni:'rakan'};
+const alias={home:'utama','portal-pelajar':'portal','semak-markah':'portal','semak-kehadiran':'portal',eksa:'eksa-osh',osh:'eksa-osh','profil-program':'profil',protal:'portal','portal-markah':'portal','portal-pensyarah':'portal',takwim:'pengumuman',alumni:'rakan'};
 let kini='utama';
 const bukaLagi=v=>{document.querySelector('.lagi').classList.toggle('buka',v);$('lagi').setAttribute('aria-expanded',v)};
 $('lagi').onclick=()=>bukaLagi($('lagi').getAttribute('aria-expanded')!='true');document.addEventListener('pointerdown',e=>{if(!e.target.closest('.lagi'))bukaLagi(false)});
@@ -546,14 +554,14 @@ const ISI={
  carta:()=>`<p>Anda boleh memasukkan beberapa carta (JPG atau PNG) serentak. Jika carta dalam PDF atau PowerPoint, simpan sebagai gambar dahulu.</p><p><button class="isi" data-a="muatCarta">Tambah gambar carta</button></p>`+K.cartaSenarai.map((g,i)=>`<fieldset><legend>Carta ${i+1}</legend><img class="penuh" src="${esc(g.gambar)}" alt=""><p><button data-a="tukarCarta" data-n="${i}">Tukar gambar</button></p>${medan('cj'+i,'Tajuk',g.tajuk,d('cartaSenarai',i,'tajuk'))}${medan('ck'+i,'Keterangan',g.keterangan,d('cartaSenarai',i,'keterangan'))}${kawalan('cartaSenarai',i,K.cartaSenarai.length)}</fieldset>`).join(''),
  eksa:()=>`<p>Gambar aktiviti dalam halaman EKSA/OSH. Anda boleh memilih beberapa gambar serentak.</p><p><button class="isi" data-a="muatEksa">Tambah gambar aktiviti</button></p>`+K.eksa.map((g,i)=>`<fieldset><legend>Gambar ${i+1}</legend><img src="${esc(g.gambar)}" alt=""><p><button data-a="tukarEksa" data-n="${i}">Tukar gambar</button></p>${medan('et'+i,'Tajuk',g.tajuk,d('eksa',i,'tajuk'))}${medan('ek'+i,'Keterangan',g.keterangan,d('eksa',i,'keterangan'))}${kawalan('eksa',i,K.eksa.length)}</fieldset>`).join(''),
  gambar:()=>`<p>Gambar lain dalam portal. Gambar utama di atas diurus dalam tab Galeri.</p>`+Object.keys(IMEJ).map(k=>{const m=K.imej[k]||IMEJ[k];return`<fieldset><legend>${esc(NAMAI[k]||k)}</legend><img class="${k=='logo'?'penuh':''}" src="${esc(m.src)}" alt="">${medan('ia-'+k,'Keterangan gambar',m.alt,`data-f="alt" data-k="${k}"`)}<div class="row"><button data-a="tukarImej" data-k="${k}">Tukar gambar</button><button data-a="asalImej" data-k="${k}" ${K.imej[k]?'':'disabled'}>Guna yang asal</button></div></fieldset>`}).join(''),
- tetapan:()=>`<fieldset><legend>Portal pelajar</legend>${medan('pp','Pautan sistem','' + (K.portalPelajar||''),'type="url" data-f="pautanPP"')}</fieldset><fieldset><legend>Gambar bergerak</legend>${medan('gs','Tempoh setiap gambar (saat)',K.galeriSaat,'type="number" min="2" max="60" data-f="saat"')}</fieldset><fieldset><legend>Kata laluan admin</legend>${JAUH?medan('k0','Kata laluan semasa','','type="password" autocomplete="current-password"'):''}${medan('k1','Kata laluan baharu','','type="password" autocomplete="new-password"')}${medan('k2','Ulang kata laluan baharu','','type="password" autocomplete="new-password"')}<button data-a="kunci">Tukar kata laluan</button></fieldset>${JAUH?'<fieldset><legend>Fail portal lama</legend><p>Masukkan kandungan daripada fail .html yang pernah anda simpan. Kandungan semasa akan diganti.</p><button data-a="import">Pilih fail portal lama</button></fieldset>':''}<fieldset><legend>Draf</legend><p>Buang semua perubahan yang belum dimuat naik dan kembali kepada portal semasa.</p><button class="buang" data-a="set">Buang draf</button></fieldset>`};
+ tetapan:()=>`<fieldset><legend>Portal pelajar</legend>${medan('ph','Pautan semak kehadiran',K.portalKehadiran||'','type="url" data-f="pautanPH"')}${medan('pp','Pautan semak markah','' + (K.portalPelajar||''),'type="url" data-f="pautanPP"')}</fieldset><fieldset><legend>Gambar bergerak</legend>${medan('gs','Tempoh setiap gambar (saat)',K.galeriSaat,'type="number" min="2" max="60" data-f="saat"')}</fieldset><fieldset><legend>Kata laluan admin</legend>${JAUH?medan('k0','Kata laluan semasa','','type="password" autocomplete="current-password"'):''}${medan('k1','Kata laluan baharu','','type="password" autocomplete="new-password"')}${medan('k2','Ulang kata laluan baharu','','type="password" autocomplete="new-password"')}<button data-a="kunci">Tukar kata laluan</button></fieldset>${JAUH?'<fieldset><legend>Fail portal lama</legend><p>Masukkan kandungan daripada fail .html yang pernah anda simpan. Kandungan semasa akan diganti.</p><button data-a="import">Pilih fail portal lama</button></fieldset>':''}<fieldset><legend>Draf</legend><p>Buang semua perubahan yang belum dimuat naik dan kembali kepada portal semasa.</p><button class="buang" data-a="set">Buang draf</button></fieldset>`};
 const isiPanel=()=>{if($('panel').hidden)return;$('tab').innerHTML=`<label for="tabPilih">Bahagian<select id="tabPilih">${Object.entries(TAB).map(([k,v])=>`<option value="${k}" ${k==tab?'selected':''}>${v}</option>`).join('')}</select></label>`;const y=$('isi').scrollTop;$('isi').innerHTML=ISI[tab]();$('isi').scrollTop=y};
 const bukaPanel=v=>{$('panel').hidden=!v;$('aPanel').setAttribute('aria-expanded',v);if(v){isiPanel();$('pTutup').focus()}else if(admin)$('aPanel').focus()};
 $('aPanel').onclick=()=>bukaPanel($('panel').hidden);$('pTutup').onclick=()=>bukaPanel(false);
 $('tab').onchange=e=>{tab=e.target.value;isiPanel();$('isi').scrollTop=0};
 $('isi').onchange=e=>{const{s,n,f,k}=e.target.dataset;let v=e.target.value.trim();if(!f)return;
- if(['pautan','pautanPP'].includes(f)&&v&&!web(v)){mesej('Pautan mesti bermula dengan https://');return}
- ubah(()=>{if(s)K[s][n][f]=f.startsWith('fokus')?v+'%':v;else if(f=='alt')K.imej[k]={...(K.imej[k]||IMEJ[k]),alt:v};else if(f=='pautanPP')K.portalPelajar=v;else if(f=='saat')K.galeriSaat=Math.min(60,Math.max(2,+v||5))});if(f=='pautanPP')lukisPP();
+ if(['pautan','pautanPP','pautanPH'].includes(f)&&v&&!web(v)){mesej('Pautan mesti bermula dengan https://');return}
+ ubah(()=>{if(s)K[s][n][f]=f.startsWith('fokus')?v+'%':v;else if(f=='alt')K.imej[k]={...(K.imej[k]||IMEJ[k]),alt:v};else if(f=='pautanPP')K.portalPelajar=v;else if(f=='pautanPH')K.portalKehadiran=v;else if(f=='saat')K.galeriSaat=Math.min(60,Math.max(2,+v||5))});
  if(f.startsWith('fokus')){e.target.closest('fieldset').querySelector('img').style.objectPosition=pos(K.galeri[n]);hp(+n)}};
 
 $('isi').onclick=e=>{const b=e.target.closest('button');if(!b)return;const{a,s,k}=b.dataset,n=+b.dataset.n;
