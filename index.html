@@ -122,7 +122,14 @@ dl.fakta{margin:0}dl.fakta div{display:grid;grid-template-columns:minmax(0,7em) 
 <p data-e="profil-4">Program Teknologi Automotif Kolej Vokasional Alor Setar merupakan program pendidikan dan latihan teknikal serta vokasional (TVET).</p>
 <p data-e="profil-5">Portal ini menghimpunkan maklumat program, pengumuman, EKSA/OSH, inovasi dan projek pelajar di satu tempat.</p>
 <a class="btn" href="#carta" data-e="profil-6">Lihat carta organisasi</a></div>
-<div><h3 style="margin-bottom:14px" data-e="profil-7">Penekanan program</h3><ul class="fokus"><li data-e="profil-8">Pembangunan pengetahuan</li><li data-e="profil-9">Kemahiran teknikal</li><li data-e="profil-10">Profesionalisme</li><li data-e="profil-11">Teknologi automotif semasa</li></ul></div></div></div>
+<div><h3 style="margin-bottom:14px" data-e="profil-7b">Penekanan program</h3><ul class="fokus"><li data-e="profil-8">Pembangunan pengetahuan</li><li data-e="profil-9">Kemahiran teknikal</li><li data-e="profil-10">Profesionalisme</li><li data-e="profil-11">Teknologi automotif semasa</li></ul></div></div></div>
+<style>
+.kotak4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 20px;margin-top:24px}.kotak4 .muka{width:100%;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:var(--biru);margin-bottom:14px}.kotak4 .muka img{width:100%;height:100%;object-fit:cover}.kotak4 .muka svg{display:block;width:100%;height:100%;fill:none;stroke:#fff;stroke-opacity:.16;stroke-width:12}.kotak4 h3{margin-bottom:5px}.kotak4 p{margin:0;line-height:1.45}
+.ruang+.ruang{margin-top:clamp(36px,5vw,64px)}.ruang.media{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px clamp(24px,4vw,56px);align-items:center}.ruang h2{margin-bottom:12px}.ruang p{white-space:pre-line}.ruang .gbr{margin:0}.ruang .gbr img{max-height:520px;border-radius:14px}.ruang iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#000}
+@media(max-width:860px){.kotak4{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.ruang.media{grid-template-columns:minmax(0,1fr)}.kotak4{gap:24px 14px}}
+</style>
+<div class="band" id="bKotak" style="padding-top:0"><div class="in"><h2 data-e="profil-7">Kaedah pengajaran dan pembelajaran</h2><button class="btn muat" data-tambah="profilKotak" style="margin:18px 0 0">Tambah kotak bergambar</button><div class="kotak4" id="kotak4"></div></div></div>
+<div class="band" id="bRuang" style="padding-top:0"><div class="in"><button class="btn muat" data-tambah="profilRuang">Tambah ruang: gambar, video atau bahan</button><div id="ruang"></div></div></div>
 <div class="band biru"><div class="in two"><h2 data-e="profil-12">Maklumat ringkas</h2><dl class="fakta"><div><dt data-e="profil-13">Institusi</dt><dd data-e="profil-14">Kolej Vokasional Alor Setar (KVAS)</dd></div><div><dt data-e="profil-15">Jabatan</dt><dd data-e="profil-16">Teknologi Mekanikal dan Pembuatan</dd></div><div><dt data-e="profil-17">Peringkat</dt><dd data-e="profil-18">SVM, DVM dan SKM</dd></div><div><dt data-e="profil-19">Moto</dt><dd lang="en" data-e="profil-20">Advancing Skills For The Future</dd></div></dl></div></div>
 </section>
 
@@ -266,6 +273,13 @@ const KANDUNGAN = {
 
   // Gambar carta organisasi dan gambar aktiviti EKSA/OSH: muat naik melalui log masuk admin
   cartaSenarai: [],
+  profilKotak: [
+    { tajuk: "Kuliah dan tutorial", keterangan: "Pembelajaran teori dan pengetahuan teknikal automotif.", gambar: "" },
+    { tajuk: "Latihan amali", keterangan: "Pemeriksaan, diagnosis, servis dan pembaikan kenderaan.", gambar: "" },
+    { tajuk: "Projek", keterangan: "Pembangunan projek, kreativiti dan inovasi teknologi.", gambar: "inovasi" },
+    { tajuk: "Latihan industri", keterangan: "Pendedahan kepada persekitaran pekerjaan sebenar.", gambar: "" }
+  ],
+  profilRuang: [],
   eksa: [],
 
   // Senarai berikut diurus melalui log masuk admin
@@ -362,7 +376,12 @@ const lukisWira=()=>{W.querySelectorAll('.lapis').forEach(e=>e.remove());L=K.gal
 $('hMain').onclick=()=>{hm=!hm;hp(hi)};
 $('hTitik').onclick=e=>{const i=[...$('hTitik').children].indexOf(e.target.closest('button'));if(i>=0)hp(i)};
 let sx=null;W.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});W.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>45)hp(hi+(d<0?1:-1))});
-const lukis=()=>{lukisTeks();lukisCarta();lukisEksa();lukisUmum();lukisProjek();lukisRakan();lukisGaleri();lukisWira()};
+const ytId=u=>/^https?:\/\/(?:(?:www\.|m\.)?youtube\.com\/(?:watch\?(?:[^#]*&)?v=|shorts\/|embed\/|live\/)|youtu\.be\/)([\w-]{11})/.exec(u||'')?.[1];
+const lukisProfil=()=>{$('bKotak').hidden=!K.profilKotak.length&&!admin;$('bRuang').hidden=!K.profilRuang.length&&!admin;
+ $('kotak4').innerHTML=K.profilKotak.map(g=>`<article><div class="muka">${g.gambar?`<img loading="lazy" src="${esc(sumber(g))}" alt="${esc(g.tajuk)}">`:'<svg viewBox="0 0 320 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-10 190C40 140 90 128 140 130C190 76 250 66 340 96M20 250C70 184 110 166 156 168C204 120 260 110 340 136"/></svg>'}</div><h3>${esc(g.tajuk)}</h3>${g.keterangan?`<p>${esc(g.keterangan)}</p>`:''}</article>`).join('');
+ $('ruang').innerHTML=K.profilRuang.map(g=>{const y=ytId(g.pautan),m=(g.gambar?gbr(g):'')||(y?`<iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/${y}" title="${esc(g.tajuk)}" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`:'');
+  return`<article class="ruang ${m?'media':''}">${m}<div>${g.tajuk?`<h2>${esc(g.tajuk)}</h2>`:''}${g.butiran?`<p>${esc(g.butiran)}</p>`:''}${web(g.pautan)&&(!y||g.gambar)?`<a class="btn" href="${web(g.pautan)}" target="_blank" rel="noopener">${esc(g.label||(y?'Tonton video':'Buka bahan'))}</a>`:''}</div></article>`}).join('')};
+const lukis=()=>{lukisTeks();lukisProfil();lukisCarta();lukisEksa();lukisUmum();lukisProjek();lukisRakan();lukisGaleri();lukisWira()};
 lukis();
 
 // Carian seluruh portal
@@ -491,21 +510,23 @@ const muatEksa=()=>pilihFail((d,semua)=>{ubah(()=>K.eksa.unshift(...semua.map(g=
 $('muatCarta').onclick=muatCarta;$('muatEksa').onclick=muatEksa;
 
 // Panel
-const TAB={galeri:'Galeri',pengumuman:'Pengumuman',takwim:'Takwim',projek:'Arkib projek tahun akhir',rakan:'Rakan industri',alumni:'Alumni',carta:'Carta',eksa:'EKSA/OSH',gambar:'Gambar',tetapan:'Tetapan'};
+const TAB={galeri:'Galeri',profilKotak:'Profil: kotak bergambar',profilRuang:'Profil: ruang tambahan',pengumuman:'Pengumuman',takwim:'Takwim',projek:'Arkib projek tahun akhir',rakan:'Rakan industri',alumni:'Alumni',carta:'Carta',eksa:'EKSA/OSH',gambar:'Gambar',tetapan:'Tetapan'};
 const NAMAI={logo:'Logo','kad-akademik':'Kad Arkib projek','kad-inovasi':'Kad Inovasi','kad-pencapaian':'Kad Industri dan alumni','inovasi-projek':'Inovasi: projek','inovasi-hadiah':'Inovasi: pencapaian'};
 const medan=(id,l,v,x='')=>`<label for="${id}">${l}<input id="${id}" value="${esc(v)}" ${x}></label>`;
 const kawalan=(s,i,n)=>`<div class="row"><button data-a="naik" data-s="${s}" data-n="${i}" ${i?'':'disabled'}>Naik</button><button data-a="turun" data-s="${s}" data-n="${i}" ${i<n-1?'':'disabled'}>Turun</button><button class="buang" data-a="buang" data-s="${s}" data-n="${i}">Buang</button></div>`;
 const d=(s,i,f)=>`data-s="${s}" data-n="${i}" data-f="${f}"`;
 // Senarai ringkas: [medan, label, jenis]
 const SENARAI={
+ profilKotak:{akhir:1,t:'Tambah kotak',n:'Kotak',p:'Kotak bergambar di bawah pengenalan program, empat sebaris di komputer. Gambar mendatar paling sesuai.',b:()=>({tajuk:'Tajuk kotak',keterangan:'',gambar:''}),m:[['gambar','Gambar','img'],['tajuk','Tajuk'],['keterangan','Keterangan','area']]},
+ profilRuang:{akhir:1,t:'Tambah ruang',n:'Ruang',p:'Setiap ruang boleh mengandungi teks, gambar, video YouTube atau pautan ke bahan lain seperti PDF di Google Drive. Kosongkan apa yang tidak diperlukan.',b:()=>({tajuk:'Tajuk ruang',butiran:'',gambar:'',pautan:'',label:''}),m:[['gambar','Gambar','img'],['tajuk','Tajuk'],['butiran','Teks','area'],['pautan','Pautan YouTube, Google Drive atau laman web','url'],['label','Tulisan pada butang, jika ada']]},
  pengumuman:{t:'Tambah pengumuman',n:'Pengumuman',p:'Pengumuman terbaru dipaparkan dahulu, dan tiga yang terkini muncul di halaman Utama.',b:()=>({tajuk:'Tajuk pengumuman',tarikh:kiniISO(),butiran:'',pautan:'',gambar:''}),m:[['gambar','Gambar atau poster','img'],['tajuk','Tajuk'],['tarikh','Tarikh','date'],['butiran','Butiran','area'],['pautan','Pautan, jika ada','url']]},
  takwim:{t:'Tambah tarikh',n:'Tarikh',p:'Disusun mengikut tarikh secara automatik. Tarikh yang berlalu dipindahkan ke bahagian bawah.',b:()=>({tajuk:'Nama aktiviti',mula:kiniISO(),tamat:'',tempat:'',gambar:''}),m:[['gambar','Gambar atau poster','img'],['tajuk','Aktiviti'],['mula','Tarikh mula','date'],['tamat','Tarikh tamat, jika lebih sehari','date'],['tempat','Tempat']]},
  projek:{t:'Tambah projek',n:'Projek',p:'Laporan boleh disimpan di Google Drive dan dipautkan di sini.',b:()=>({tajuk:'Tajuk projek',tahun:String(new Date().getFullYear()),ringkasan:'',pelajar:'',penyelia:'',pautan:'',gambar:''}),m:[['gambar','Gambar projek','img'],['tajuk','Tajuk'],['tahun','Tahun','number'],['ringkasan','Ringkasan','area'],['pelajar','Pelajar'],['penyelia','Penyelia'],['pautan','Pautan laporan','url']]},
  rakan:{t:'Tambah rakan industri',n:'Rakan',p:'Masukkan syarikat yang telah bersetuju disenaraikan.',b:()=>({nama:'Nama syarikat',kerjasama:'',pautan:'',gambar:''}),m:[['gambar','Logo','img'],['nama','Nama syarikat'],['kerjasama','Bentuk kerjasama'],['pautan','Laman web','url']]},
  alumni:{t:'Tambah alumni',n:'Alumni',p:'Dapatkan persetujuan alumni sebelum memaparkan nama, gambar dan kisahnya.',b:()=>({nama:'Nama alumni',tahun:'',kerjaya:'',kisah:'',gambar:''}),m:[['gambar','Gambar','img'],['nama','Nama'],['tahun','Tahun tamat','number'],['kerjaya','Pekerjaan dan majikan'],['kisah','Kisah ringkas','area']]}};
-const medanS=(s,i,g,[f,l,j])=>{const id=`${s}-${f}-${i}`;return j=='img'?`${g[f]?`<img class="penuh" src="${esc(g[f])}" alt="">`:''}<div class="row" style="margin-bottom:14px"><button data-a="gambarS" data-s="${s}" data-n="${i}">${g[f]?'Tukar':'Tambah'} ${l.toLowerCase()}</button>${g[f]?`<button data-a="buangGambarS" data-s="${s}" data-n="${i}">Buang gambar</button>`:''}</div>`:j=='area'?`<label for="${id}">${l}<textarea id="${id}" ${d(s,i,f)}>${esc(g[f])}</textarea></label>`:medan(id,l,g[f],(j?`type="${j}" `:'')+d(s,i,f))};
+const medanS=(s,i,g,[f,l,j])=>{const id=`${s}-${f}-${i}`;return j=='img'?`${g[f]?`<img class="penuh" src="${esc(sumber(g))}" alt="">`:''}<div class="row" style="margin-bottom:14px"><button data-a="gambarS" data-s="${s}" data-n="${i}">${g[f]?'Tukar':'Tambah'} ${l.toLowerCase()}</button>${g[f]?`<button data-a="buangGambarS" data-s="${s}" data-n="${i}">Buang gambar</button>`:''}</div>`:j=='area'?`<label for="${id}">${l}<textarea id="${id}" ${d(s,i,f)}>${esc(g[f])}</textarea></label>`:medan(id,l,g[f],(j?`type="${j}" `:'')+d(s,i,f))};
 const senarai=s=>{const c=SENARAI[s];return`<p>${c.p}</p><p><button class="isi" data-a="tambahS" data-s="${s}">${c.t}</button></p>`+K[s].map((g,i)=>`<fieldset><legend>${c.n} ${i+1}</legend>${c.m.map(m=>medanS(s,i,g,m)).join('')}${kawalan(s,i,K[s].length)}</fieldset>`).join('')};
-const tambahS=s=>{tab=s;ubah(()=>K[s].unshift(SENARAI[s].b()));bukaPanel(true);$('isi').scrollTop=0;const e=$('isi').querySelector('input[data-f=tajuk],input[data-f=nama]');e.focus();e.select()};
+const tambahS=s=>{tab=s;const c=SENARAI[s];ubah(()=>c.akhir?K[s].push(c.b()):K[s].unshift(c.b()));bukaPanel(true);const fs=$('isi').querySelectorAll('fieldset'),f=c.akhir?fs[fs.length-1]:fs[0],e=f.querySelector('input[data-f=tajuk],input[data-f=nama]');$('isi').scrollTop=c.akhir?f.offsetTop-$('isi').offsetTop-12:0;e.focus({preventScroll:true});e.select()};
 $$('[data-tambah]').forEach(b=>b.onclick=()=>tambahS(b.dataset.tambah));
 const ISI={
  ...Object.fromEntries(Object.keys(SENARAI).map(s=>[s,()=>senarai(s)])),
